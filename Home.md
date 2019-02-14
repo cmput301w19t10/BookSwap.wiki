@@ -2,12 +2,12 @@
 Welcome to the BookSwap wiki!
 
 ## Team Members
-Haowei Z. - hzhong1  
-Miley C. - cao4  
-Chaoran M. - cmeng2  
-Grant L. - jcliu  
-Bowen H. - bh1  
-Yifu C. - yifu3  
+* Haowei Z. - hzhong1  
+* Miley C. - cao4  
+* Chaoran M. - cmeng2  
+* Grant L. - jcliu  
+* Bowen H. - bh1  
+* Yifu C. - yifu3  
 
 Project Part 2 Deliverables 
 * [Use Case specifications]
