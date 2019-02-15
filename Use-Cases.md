@@ -167,7 +167,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="02.01.01">**02.01.01**</a>  |
+| ID |   <a name="2.01.01">**02.01.01**</a>  |
 | Name |Account creation  |
 | Goal |Actors: User  |
 | Trigger |As a new user, I want to be able to create a new account with a unique username and some information  |
@@ -180,7 +180,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="02.01.02">**02.01.02**</a>  |
+| ID |   <a name="2.01.02">**02.01.02**</a>  |
 | Name |Account login  |
 | Goal |Actors: User  |
 | Trigger |As an existing user, I want to be able to log into my account  |
@@ -193,7 +193,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="02.02.01">**02.02.01**</a>  |
+| ID |   <a name="2.02.01">**02.02.01**</a>  |
 | Name |View My Profile  |
 | Goal |Actors: User  |
 | Trigger |As a user, I want to be able to view my profile  |
@@ -206,7 +206,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="02.02.02">**02.02.02**</a>  |
+| ID |   <a name="2.02.02">**02.02.02**</a>  |
 | Name |Edit Profile  |
 | Goal |Actors: User  |
 | Trigger |As a user, I want to be able to edit and update my profile  |
@@ -219,7 +219,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="02.03.01">**02.03.01**</a>  |
+| ID |   <a name="2.03.01">**02.03.01**</a>  |
 | Name |View Any Profile  |
 | Goal |Actors: User, user2  |
 | Trigger |As a user, I want to be able view a profile of a given username  |
@@ -232,7 +232,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="02.03.02">**02.03.02**</a>  |
+| ID |   <a name="2.03.02">**02.03.02**</a>  |
 | Name |Search for user  |
 | Goal |Actors: User, user2  |
 | Trigger |As a user, I want to be able to search for a user of a given username  |
@@ -245,7 +245,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="06.01.01">**06.01.01**</a>  |
+| ID |   <a name="6.01.01">**06.01.01**</a>  |
 | Name |Owner lends book to borrower  |
 | Goal |Actors: Owner , Book , borrower  |
 | Trigger |As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.  |
@@ -258,7 +258,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="06.02.01">**06.02.01**</a>  |
+| ID |   <a name="6.02.01">**06.02.01**</a>  |
 | Name |Actors: Book, borrower  |
 | Goal |As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.  |
 | Trigger |Borrower click the menu in the top right, select scan to borrow.  |
@@ -271,7 +271,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="06.03.01">**06.03.01**</a>  |
+| ID |   <a name="6.03.01">**06.03.01**</a>  |
 | Name |View Borrowed Books  |
 | Goal |Actors: Borrower, books  |
 | Trigger |As a borrower, I want to be able to view a list of books I am borrowing, each book with its description and owner username.  |
@@ -284,7 +284,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="07.01.01">**07.01.01**</a>  |
+| ID |   <a name="7.01.01">**07.01.01**</a>  |
 | Name |Borrower hands over book  |
 | Goal |Actors Borrower, book  |
 | Trigger |As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available  |
@@ -297,7 +297,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="07.02.01">**07.02.01**</a>  |
+| ID |   <a name="7.02.01">**07.02.01**</a>  |
 | Name |Owner receives the book  |
 | Goal |Actors Owner book  |
 | Trigger |As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available  |
