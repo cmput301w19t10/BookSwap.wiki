@@ -478,7 +478,7 @@
 owner scan the ISBN code for get back the book  |
 | Precondition |This book in borrowing list with status “returning”|
 | Postcondition |This book in borrowing list with status “available” |
-| Basicflow |Basic Flow<br>1. Owner find that the book with status “returning”<br>2. Owner click the menu on the top right<br>3. Owner click the choice “scan to return”<br>4. Owner scan the book ISBN code<br>5. The status for the book become “available”<br>  |
+| Basicflow |1. Owner find that the book with status “returning”<br>2. Owner click the menu on the top right<br>3. Owner click the choice “scan to return”<br>4. Owner scan the book ISBN code<br>5. The status for the book become “available”<br> |
 | Alternative flow |Owner can click the menu on the top right to choose scan to borrow.<br>  |
 | Exception flow |Owner cannot receive the book for the status is not “returning”<br>  |
 |Includes|  |
