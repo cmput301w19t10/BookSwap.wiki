@@ -271,6 +271,51 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
+| ID |  <a name="04.02.01">**04.02.01**</a>  |
+| Name |Borrower view requested books  |
+| Participating |Actors Book , borrower |
+| Goal |As a borrower, I want to view a list of books I have requested, each book with its description, and owner username |
+| Trigger |Borrower click on the requested book button to view the books requested by himself or herself |
+| Precondition |A borrower wants to view requested books|
+| Postcondition |No change  |
+| Basicflow |1.	Borrower want to view that  book list includes all books requested by him or herself<br>2.Borrower click on “requested books” button<br>3.All the books will appear in requested list<br>  |
+| Alternative flow | Borrower could click on swap button in this interface |
+| Exception flow | No |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="04.03.01">**04.03.01**</a>  |
+| Name |Owner get notified of request  |
+| Participating |Actors Borrower, Owner, book |
+| Goal |As an owner, I want to be notified of a request  |
+| Trigger |borrower click on  button to request a book from books available |
+| Precondition |Owner has at least a book in the  library which is available|
+| Postcondition |For owner, the notification number in the red button adds one<br>
+For borrower, The book requested appears in the requested book list<br>
+For owner, A request appear in the request list of the book<br>|
+| Basicflow |1.	a borrow request a book of a owner<br> 2.	owner received a message of this request action<br>3.	click on this notification<br>4.	show all the info of this action<br>  |
+| Alternative flow |No<br>  |
+| Exception flow |The notification may not be the notification of request<br>  |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="04.04.01">**04.04.01**</a>  |
+| Name |Owner view requests of a book  |
+| Participating Actor| Owner, book  |
+| Goal |As an owner, I want to view all the requests on one of my books. |
+| Trigger |on “available” to view all his or her books  |
+| Precondition |A Owner wants to view requests of his or her books|
+| Postcondition |nothing changes  |
+| Basicflow |1.	Owner click on “available” button to get the list of all his books first<br>2.	choose one book that he or her concerns<br>3.	click on it to view all the requests<br>  |
+| Alternative flow | You could decline or accept a request on the interface |
+| Exception flow | NO|
+|Includes|  |
+
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
 | ID |   <a name="6.01.01">**06.01.01**</a>  |
 | Name |Owner lends book to borrower  |
 | Goal |Actors: Owner , Book , borrower  |
