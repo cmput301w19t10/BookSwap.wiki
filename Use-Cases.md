@@ -219,10 +219,11 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="2.02.02">**02.02.02**</a>  |
 | Name |Edit Profile  |
-| Goal |Actors: User  |
-| Trigger |As a user, I want to be able to edit and update my profile  |
-| Precondition |User selects edit profile button.
-| Postcondition |User has a valid account  |
+| Participating Actors| User|
+| Goal |As a user, I want to be able to edit and update my profile  |
+| Trigger |ser selects edit profile button.|
+| Precondition |User has a valid account  |
+| Postcondition |User profile is edited and updated.|
 | Basicflow |1. User selects the edit profile.<br>2. User edits contact information in the text box.<br>3. User edits profile picture by selecting profile picture<br>4. User select “Save” Button to save the edited profile.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
