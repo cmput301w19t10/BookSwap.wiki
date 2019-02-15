@@ -85,7 +85,7 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.04.01">**1.04.01**</a>  |
 | Name |View books  |
-|Participating Actors |Owner
+|Participating Actors |Owner |
 | Goal |As an owner, I want to be able to view summarized information of all my books  |
 | Trigger |Owner selects "view books" panel|
 | Precondition  |Owner has books, Owner is logged in  |
