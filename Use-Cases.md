@@ -120,3 +120,29 @@
 | Alternative flow |  |
 | Exception flow |1. Owner presses saved with empty essential fields<br>2. System refuses to save and notifies owner that required fields must be filled.<br>  |
 |Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="1.07.01">**1.07.01**</a>  |
+| Name |Delete Book  |
+| Goal |Actors: Owner  |
+| Trigger |As an owner, I want to be able to delete one of my books  |
+| Precondition |Owner selects delete book from edit menu (1.06.01)
+| Postcondition |Owner owns selected book, owner has a book  |
+| Basicflow |1. Owner selects a book<br>2. Owner selects delete book<br>3. system deletes the book<br>4. System notifies all affected requesting users<br>5. System returns owner to previous screen<br>  |
+| Alternative flow |  |
+| Exception flow |3.1 Book is "accepted" or "borrowed"<br>3.2 system notifies owner that book can not be deleted for above reason<br>3.3 System returns to edit book screen.<br>  |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="02.01.01">**02.01.01**</a>  |
+| Name |Account creation  |
+| Goal |Actors: User  |
+| Trigger |As a new user, I want to be able to create a new account with a unique username and some information  |
+| Precondition |User opens app
+| Postcondition |User is not already logged in  |
+| Basicflow |Basic Flow: ???<br>  |
+| Alternative flow |  |
+| Exception flow |  |
+|Includes|  |
