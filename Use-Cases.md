@@ -381,7 +381,7 @@
 | Basicflow |1.	Owner view all his or her books in library<br><br>2.Owner click on book image<br>3.Owner finds there are some requests with all the info<br>4.	choose one request <br>5.click on “accept” button ace |
 | Alternative  flow | You could also decline a request on this interface|
 | Exception Flow | |
-|Includes| [Use Case 1.3.1](#1.03.01) and [Use Case 1.4.1](#1.04.01) |
+|Includes| [Use Case 1.3.1](#1.03.01) ， [Use Case 1.4.1](#1.04.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -438,7 +438,7 @@
 | Basicflow |1. Owner initiates swap<br>2. Owner clicks on scan button in swap menu<br>3. Owner scans ISBN code for this book<br>4. System asks for confirmation of code, and swap<br>5. Owner clicks confirm<br>6. System waits for confirmation from borrower<br>7. Book is updated to "borrowed" and given to the borrower.<br>  |
 | Alternative flow | 1. Owner can clicks cancel during scan <br> 2. System presents previous swap screen.|
 | Exception flow | 1. System can't read barcode.<br> 2. System presents previous swap screen.<br>  |
-|Includes|  |
+|Includes| [Use Case 5.1.1](#5.01.01) |
 
 
 
@@ -454,7 +454,7 @@
 | Basicflow |2. Borrower scans the book<br>3. System presents swap, and asks for confirmation.<br>4. Borrower confirms the selections<br>5. Book is now borrowed.<br>Alternative Flow:<br>  |
 | Alternative flow |1. Borrower can clicks cancel during scan<br> 2. System presents previous screen.<br>  |
 | Exception flow |  1. System can't read barcode.<br>2. System notifies user, returns to previous screen. |
-|Includes|  |
+|Includes| [Use Case 5.3.1](#5.03.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -468,7 +468,7 @@
 | Basicflow |1. Borrower selects the "borrowed books" button<br>2. System presents a view of borrowed books<br>3. The borrower can select any book for more information (see 1.04.01)<br>  |
 | Alternative flow |  |
 | Exception flow |  |
-|Includes| [Use Case 1.5.4](#1.05.04) |
+|Includes| [Use Case 1.5.4](#1.05.04)and [Use Case 5.4.1](#5.04.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -480,9 +480,9 @@
 | Precondition | This book in borrowing list with status “accepted”|
 | Postcondition |For borrower, The book status will be “returning” |
 | Basicflow |1. user click the menu in the top right in activity “borrowing list”<br>2. click “scan to return”<br>3. scan the ISBN code for the book<br>4. The book in borrowing list status will become “returning”<br>  |
-| Alternative flow |1.Borrower can click the menu on the activity top right to scan to borrow.<br>2.Borrower can click the list item in borrowing list to view the detail for the book.<br>  |
-| Exception flow |1.Can not hand over book for the status is  not “accepted”<br>  |
-|Includes|  |
+| Alternative flow |1. Borrower can click the menu on the activity top right to scan to borrow.<br>2.Borrower can click the list item in borrowing list to view the detail for the book.<br>  |
+| Exception flow |1. Can not hand over book for the status is not “accepted”<br>  |
+|Includes| [Use Case 7.2.1](#7.02.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -509,7 +509,7 @@
 | Postcondition |Owner adds a photo to their book  |
 | Basicflow |1. Owner selects their photoframe<br>2. Owner taps “add photo” button<br>3. System presents owner with android gallery<br>4. Owner taps one photo to select<br>5. Owner taps “Save”<br>6. Owner taps “Save” again<br>7. System notifies that photo has been successfully updated<br>  |
 | Alternative flow | 2.1 Owner selects “cancel” <br> 2.2 System escapes photo saving activity, photo is unchanged <br> |
-| Exception flow |  |
+| Exception flow | [Use Case 1.6.1](#1.06.01) |
 |Includes|  |
 
 | TYPE | DESCRIPTION|
@@ -524,7 +524,7 @@
 | Basicflow |1. Owner selects his photoframe<br>2. Owner selects “delete photo”<br>3. Photo is deleted from system<br>  |
 | Alternative flow | 2.1 Owner selects “cancel”<br> 2.2 System escapes photo saving activity, photo is unchanged<br> |
 | Exception flow | |
-|Includes|  |
+|Includes| [Use Case 1.6.1](#1.06.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -538,7 +538,7 @@
 | Basicflow |1.  User taps on the photoframe<br>2.  User taps on the photo in the photo activity<br>3.  System presents full size image view<br>  |
 | Alternative flow | 2.1 User selects “cancel”<br> 2.2 System escapes photo activity<br>|
 | Exception flow ||
-|Includes|  |
+|Includes| [Use Case 1.6.1](#1.06.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -566,7 +566,7 @@
 | Basicflow |1.  Borrower taps on an accepted swap request<br>2. 	Borrower taps on location details<br>3. 	System presents borrower with a map and comments<br>4. 	Borrower taps on map<br>5.  System presents google maps with tagged location<br>6. 	Borrower taps back<br>7. 	System presents main location details screen<br>8. 	Borrower taps back<br>9. 	System shows swap details screen<br>  |
 | Alternative flow |  |
 | Exception flow | None |
-|Includes|  |
+|Includes| [Use Case 1.6.1](#1.06.01) |
 
 
 |TYPE | DESCRIPTION|
