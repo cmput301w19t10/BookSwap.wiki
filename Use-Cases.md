@@ -328,7 +328,8 @@
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="6.02.01">**06.02.01**</a>  |
-| Name |Actors: Book, borrower  |
+| Name |borrower accept book  |
+| particapating actor |Book, borrower  |
 | Goal |As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.  |
 | Trigger |Borrower click the menu in the top right, select scan to borrow.  |
 | Precondition |Owner has initiated swap, owner has confirmed swap
