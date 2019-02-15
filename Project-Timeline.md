@@ -1,1 +1,1 @@
-[[/doc/Timeline.pdf|Project timeline Feb 15]]
+[[https://github.com/cmput301w19t10/BookSwap/blob/master/doc/Timeline.pdf | alt=timeline]]
