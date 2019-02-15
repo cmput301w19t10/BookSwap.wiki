@@ -15,6 +15,8 @@
 * [Use case 2.3.1: Related User Story: US 02.03.01](#2.03.01): View any profile
 * [Use case 2.3.2: Related User Story: US 02.03.02](#2.03.01): Search for user
 * [Use case 3.1.1: Related User Story: US 03.01.01](#3.01.01): Search for books
+* [Use case 3.2.1: Related User Story: US 03.02.01](#3.02.01): View Available books as Borrower
+* [Use case 3.2.2: Related User Story: US 03.02.01](#3.02.02): View Requested books as Borrower
 * [Use case 4.1.1: Related User Story: US 04.01.01](#4.01.01): borrower request a book 
 * [Use case 4.2.1: Related User Story: US 04.02.01](#4.02.01): Borrower view requested books
 * [Use case 4.3.1: Related User Story: US 04.03.01](#4.03.01): Owner get notified of request
@@ -280,7 +282,35 @@
 | Basicflow |1. User enters the keyword.<br>2. User hit enter.<br>3. A list of book titles that their descriptions contain the key words are displayed |
 | Alternative flow | None |
 | Exception flow | None |
-|Includes| Use Case 6.2.1](#6.02.01) and Use Case 1.5.1](#1.05.01)|
+|Includes| [Use Case 6.2.1](#6.02.01) and [Use Case 1.5.1](#1.05.01)|
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="3.02.01">**03.02.01**</a>  |
+| Name |View Available books as borrower|
+|participating actor| Borrower |
+| Goal |As a borrower, I want to be able to view all the books are available|
+| Trigger | |
+| Precondition |Inside Borrower tab|
+| Postcondition |A list view of possible books to be borrowed are displayed|
+| Basicflow |1. Borrower taps "available" tab <br>2. System presents books that are available. |
+| Alternative flow | None |
+| Exception flow | None |
+|Includes| |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="3.02.02">**03.02.02**</a>  |
+| Name |View requested books as borrower|
+|participating actor| Borrower |
+| Goal |As a borrower, I want to be able to view all the books that are requested|
+| Trigger | |
+| Precondition |Inside Borrower tab|
+| Postcondition |A list view of possible books to be borrowed are displayed|
+| Basicflow |1. Borrower taps "requested" tab <br>2. System presents books that are available. |
+| Alternative flow | None |
+| Exception flow | None |
+|Includes| |
 
 
 | TYPE | DESCRIPTION|
