@@ -244,10 +244,11 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="2.03.01">**02.03.01**</a>  |
 | Name |View Any Profile  |
-| Goal |Actors: User, user2  |
-| Trigger |As a user, I want to be able view a profile of a given username  |
-| Precondition |User selects a profile.
-| Postcondition |user2 is a valid user  |
+| Participating Actors| User, User2|
+| Goal |As a user, I want to be able view a profile of a given username  |
+| Trigger |User selects a profile.|
+| Precondition |user2 is a valid user  |
+| Postcondition |??? |
 | Basicflow |1. User selects a profile<br>2. System presents user with profile information<br>  |
 | Alternative flow |  |
 | Exception flow |  |
