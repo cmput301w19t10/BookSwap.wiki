@@ -89,10 +89,11 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.05.01">**1.05.01**</a>  |
 | Name |View books by status (Available)  |
-| Goal |Actors: Owner  |
-| Trigger |As an owner, I want to be able to view my books that are available  |
-| Precondition |Owner has books
-| Postcondition |a  |
+| Participating Actors| Owner  |
+| Goal |As an owner, I want to be able to view my books that are available  |
+| Trigger |Owner has books
+| Precondition |？？？|
+| Postcondition |？？？|
 | Basicflow |1. Owner selects the available button in his books<br>2. System presents a list of owner's available books<br>3. Owner selects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
@@ -103,10 +104,11 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.05.02">**1.05.02**</a>  |
 | Name |View books by status (Requested)  |
-| Goal |Actors: Owner  |
-| Trigger |As an owner, I want to be able to view my books that are available  |
-| Precondition |Owner has books
-| Postcondition |a  |
+|Participating Actors| Owner  |
+| Goal |As an owner, I want to be able to view my books that are available  |
+| Trigger |Owner has books
+| Precondition |???|
+| Postcondition |???|
 | Basicflow |1. Owner selects the Requested button in their books<br>2. System presents a list of owner's available books<br>3. Owner slects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
@@ -117,10 +119,11 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.05.03">**1.05.03**</a>  |
 | Name |View books by status (Accepted)  |
-| Goal |Actors: Owner  |
-| Trigger |As an owner, I want to be able to view my books that are available  |
-| Precondition |Owner has books  |
-| Postcondition |  |
+|Participating Actors| Owner|
+| Goal |As an owner, I want to be able to view my books that are available  |
+| Trigger |Owner has books  |
+| Precondition |???|
+| Postcondition |???|
 | Basicflow |1. Owner selects the Accepted button in his books<br>2. System presents a list of owner's available books<br>3. Owner selects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
@@ -130,10 +133,11 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.05.04">**1.05.04**</a>  |
 | Name |View books by status (Borrowed)  |
-| Goal |Actors: Owner  |
-| Trigger |As an owner, I want to be able to view my books that are available  |
-| Precondition |Owner has books
-| Postcondition |s  |
+|Participating Actors| Owner|
+| Goal |As an owner, I want to be able to view my books that are available  |
+| Trigger |Owner has books|
+| Precondition |??|
+| Postcondition |??? |
 | Basicflow |1. Owner selects the Borrowed button in his books<br>2. System presents a list of owner's available books<br>3. Owner selects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
