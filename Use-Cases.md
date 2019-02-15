@@ -8,6 +8,23 @@
 * [Use case 1.5.4: Related User Story: US 01.05.04](#1.05.04) 
 * [Use case 1.6.1: Related User Story: US 01.06.01](#1.06.01)
 * [Use case 1.7.1: Related User Story: US 01.07.01](#1.07.01) 
+* [Use case 2.1.1: Related User Story: US 02.01.01](#2.01.01) 
+* [Use case 2.1.2: Related User Story: US 02.01.02](#2.01.02)
+* [Use case 2.2.1: Related User Story: US 02.02.01](#2.02.01)
+* [Use case 2.2.2: Related User Story: US 02.02.02](#2.02.02)   
+* [Use case 2.3.1: Related User Story: US 02.03.01](#2.03.01)
+* [Use case 2.3.2: Related User Story: US 02.01.01](#2.03.02)
+* [Use case 6.1.1: Related User Story: US 06.01.01](#6.01.01)
+* [Use case 6.2.1: Related User Story: US 06.02.01](#6.02.01)
+* [Use case 6.3.1: Related User Story: US 06.01.01](#6.03.01) 
+* [Use case 7.1.1: Related User Story: US 07.01.01](#7.01.01)
+* [Use case 7.2.1: Related User Story: US 07.02.01](#7.02.01)
+* [Use case 8.1.1: Related User Story: US 08.01.01](#8.01.01) 
+* [Use case 8.2.1: Related User Story: US 08.02.01](#8.02.01) 
+* [Use case 8.3.1: Related User Story: US 08.03.01](#8.03.01)
+* [Use case 9.1.1: Related User Story: US 09.01.01](#9.01.01)
+* [Use case 9.2.1: Related User Story: US 02.01.01](#9.02.01) 
+
 
 
 | TYPE | DESCRIPTION|
