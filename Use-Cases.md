@@ -13,7 +13,16 @@
 * [Use case 2.2.1: Related User Story: US 02.02.01](#2.02.01): View my profile
 * [Use case 2.2.2: Related User Story: US 02.02.02](#2.02.01): Edit my profile
 * [Use case 2.3.1: Related User Story: US 02.03.01](#2.03.01): View any profile
-* [Use case 2.3.2: Related User Story: US 02.01.01](#2.03.01): Search for user
+* [Use case 2.3.2: Related User Story: US 02.03.02](#2.03.02): Search for user
+* [Use case 3.1.1: Related User Story: US 03.01.01](#3.01.01): Search for books
+* [Use case 4.1.1: Related User Story: US 04.01.01](#4.01.01): borrower request a book 
+* [Use case 4.2.1: Related User Story: US 04.02.01](#4.02.01): Borrower view requested books
+* [Use case 4.3.1: Related User Story: US 04.03.01](#4.03.01): Owner get notified of request
+* [Use case 4.4.1: Related User Story: US 04.04.01](#4.04.01): Owner view requests of a book 
+* [Use case 5.1.1: Related User Story: US 05.01.01](#5.01.01):Owner accept a request
+* [Use case 5.2.1: Related User Story: US 05.02.01](#5.02.01): Owner decline a request
+* [Use case 5.3.1: Related User Story: US 05.03.01](#5.03.01): borrower gets notified for a accept
+* [Use case 5.4.1: Related User Story: US 05.04.01](#5.04.01): Borrower view  books of accepted books 
 * [Use case 6.1.1: Related User Story: US 06.01.01](#6.01.01): Owner lends book to borrower
 * [Use case 6.2.1: Related User Story: US 06.02.01](#6.02.01): Borrower accept book
 * [Use case 6.3.1: Related User Story: US 06.03.01](#6.03.01): View borrowed books
