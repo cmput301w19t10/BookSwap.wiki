@@ -414,13 +414,15 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="6.01.01">**06.01.01**</a>  |
 | Name |Owner lends book to borrower  |
-| Goal |Actors: Owner , Book , borrower  |
-| Trigger |As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.  |
-| Precondition |Owner initiates trade
-| Postcondition |This book accepted  |
+| Participating Actors| Owner, Book, Borrower|
+| Goal |As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.  |
+| Trigger |Owner initiates trade|
+| Precondition |This book accepted
+| Postcondition |Book is labeled "borrowed" |
 | Basicflow |1. Owner initiates swap<br>2. Owner clicks on scan button in swap menu<br>3. Owner scans ISBN code for this book<br>4. System asks for confirmation of code, and swap<br>5. Owner clicks confirm<br>6. System waits for confirmation from borrower<br>7. Book is updated to "borrowed" and given to the borrower.<br>  |
-| Alternative flow |  |
-| Exception flow |2. System presents previous swap screen.<br>  |
+| Alternative flow | 1. Owner can clicks cancel during scan <br>
+    2. System presents previous swap screen.|
+| Exception flow | 1. System can't read barcode.<br> 2. System presents previous swap screen.<br>  |
 |Includes|  |
 
 | TYPE | DESCRIPTION|
