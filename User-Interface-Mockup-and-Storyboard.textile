@@ -6,4 +6,4 @@ Look in /TheProfessionals/Docs/Mockup PNGs/ for high quality versions, or view t
 
 --
 
-![Storyboard](https://github.com/cmput301w19t10/BookSwap/blob/master/doc/First%20story%20board.png?raw=true)
+[(https://github.com/cmput301w19t10/BookSwap/blob/master/doc/First%20story%20board.png?raw=true)]
