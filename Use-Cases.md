@@ -252,7 +252,7 @@
 | Basicflow |1. User selects a profile<br>2. System presents user with profile information<br>  |
 | Alternative flow |  |
 | Exception flow |  |
-|Includes|  |
+|Includes| [Use Case 2.1.1](#2.01.01)|
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -270,20 +270,6 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="2.03.02">**02.03.02**</a>  |
-| Name |Search for user  |
-| Participating Actors| User, User2|
-| Goal |As a user, I want to be able to search for a user of a given username  |
-| Trigger |User selects the search bar in profile screen.|
-| Precondition |user2 is a valid user  |
-| Postcondition |???|
-| Basicflow |1. User selects search bar<br>2. System prompts user to enter in information<br>3. User enters in a user Name<br>4. System shows all profiles matching that database<br>  |
-| Alternative flow |  |
-| Exception flow |  |
-|Includes|  |
-
-| TYPE | DESCRIPTION|
-| ------------- |---------------------------------------------------------|
 | ID |   <a name="3.01.01">**03.01.01**</a>  |
 | Name |Search Books|
 |participating actor| User |
@@ -294,7 +280,7 @@
 | Basicflow |1. User enters the keyword.<br>2. User hit enter.<br>3. A list of book titles that their descriptions contain the key words are displayed |
 | Alternative flow | None |
 | Exception flow | None |
-|Includes| US 06.02.01 |
+|Includes| Use Case 6.2.1](#6.02.01) and Use Case 1.5.1](#1.05.01)|
 
 
 | TYPE | DESCRIPTION|
@@ -309,7 +295,7 @@
 | Basicflow |1.	a borrower wants request a book and that book is available<br>2.	Borrower click “available”  to view books available in library<br>3.	Click the request button to send a request<br>  |
 | Alternative flow |  |
 | Exception flow |Borrower cannot request a book whose status is borrowed or accepted<br>  |
-|Includes|  |
+|Includes| Use Case 1.5.1](#1.05.01) and Use Case 3.2.1](#3.02.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -320,10 +306,10 @@
 | Trigger |Borrower click on the requested book button to view the books requested by himself or herself |
 | Precondition |A borrower wants to view requested books|
 | Postcondition |No change  |
-| Basicflow |1.	Borrower want to view that  book list includes all books requested by him or herself<br>2.Borrower click on “requested books” button<br>3.All the books will appear in requested list<br>  |
+| Basicflow |1.	Borrower wants to view that book list includes all books requested by him or herself<br>2.Borrower click on “requested books” button<br>3. All the books will appear in the requested list<br>  |
 | Alternative flow | Borrower could click on swap button in this interface |
 | Exception flow | No |
-|Includes| [Use Case 1.5.2](#1.05.02) |
+|Includes| [Use Case 1.5.1](#1.05.01) and [Use Case 1.4.1](#1.04.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -337,7 +323,7 @@
 | Basicflow |1.	a borrow request a book of a owner<br> 2.owner received a message of this request action<br>3.	click on this notification<br>4.	show all the info of this action<br>  |
 | Alternative flow |No<br>  |
 | Exception flow |The notification may not be the notification of request<br>  |
-|Includes|  |
+|Includes| [Use Case 1.3.1](#1.03.01) and [Use Case 1.5.1](#1.05.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -351,7 +337,7 @@
 | Basicflow |1.	Owner click on “available” button to get the list of all his books first<br>2.	choose one book that he or her concerns<br>3.	click on it to view all the requests<br>  |
 | Alternative flow | You could decline or accept a request on the interface |
 | Exception flow | NO|
-|Includes|  |
+|Includes| [Use Case 1.3.1](#1.03.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -365,7 +351,7 @@
 | Basicflow |1.	Owner view all his or her books in library<br><br>2.Owner click on book image<br>3.Owner finds there are some requests with all the info<br>4.	choose one request <br>5.click on “accept” button ace |
 | Alternative  flow | You could also decline a request on this interface|
 | Exception Flow | |
-|Includes|  |
+|Includes| [Use Case 1.3.1](#1.03.01) and [Use Case 1.4.1](#1.04.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -379,7 +365,7 @@
 | Basicflow |1.Owner click on button “available” to open  his books list <br>2.choose the book he or she wants to view<br>3.choose one request to decline |
 | Alternative  flow | You could also decline a request on this interface|
 | Exception Flow | |
-|Includes|  |
+|Includes| [Use Case 1.3.1](#1.03.01) and [Use Case 1.4.1](#1.05.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -393,7 +379,7 @@
 | Basicflow |1.Owner click on accept for a request<br>2.borrower receive one more notification<br>3.borrower click on this notification and could see the info |
 | Alternative flow | No|
 | Exception Flow | The notification may due to swap instead of accept|
-|Includes|  |
+|Includes| [Use Case 1.3.1](#1.03.01) and [Use Case 4.3.1](#4.03.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -407,7 +393,7 @@
 | Basicflow |1. Borrower click on book requested<br>2. those with status “accepted”  show up|
 | Alternative flow | You could click on swap button on this interface|
 | Exception Flow | |
-|Includes| [Use Case 1.5.3](#1.05.03) |
+|Includes| [Use Case 4.2.1](#4.02.01) |
 
 
 | TYPE | DESCRIPTION|
