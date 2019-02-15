@@ -132,9 +132,9 @@
 | Name |View books by status (Accepted)  |
 |Participating Actors| Owner|
 | Goal |As an owner, I want to be able to view my books that are available  |
-| Trigger |Owner has books  |
-| Precondition |???|
-| Postcondition |???|
+| Trigger |Owner tap "accepted" icon on the screen   |
+| Precondition |Owner has accepted books |
+| Postcondition |List od Accepted books are presented |
 | Basicflow |1. Owner selects the Accepted button in his books<br>2. System presents a list of owner's available books<br>3. Owner selects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
