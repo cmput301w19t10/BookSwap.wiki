@@ -54,3 +54,18 @@
 | Alternative flow |  |
 | Exception flow |3.1 Owner has no books<br>3.2 System notifies user has no books<br>  |
 |Includes|  |
+
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="1.05.01">**1.05.01**</a>  |
+| Name |View books by status (Available)  |
+| Goal |Actors: Owner  |
+| Trigger |As an owner, I want to be able to view my books that are available  |
+| Precondition |Owner has books
+| Postcondition |a  |
+| Basicflow |1. Owner selects the available button in his books<br>2. System presents a list of owner's available books<br>3. Owner selects back button<br>4. System reverts to previous screen.<br>  |
+| Alternative flow |  |
+| Exception flow |  |
+|Includes|  |
+
