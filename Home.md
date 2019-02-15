@@ -11,6 +11,6 @@ Welcome to the BookSwap wiki!
 
 Project Part 2 Deliverables 
 * [Use Case specifications](https://github.com/cmput301w19t10/BookSwap/wiki/Use-Cases)
-* [User Interface Mockup and Storyboard]
+* [User Interface Mockup and Storyboard](https://github.com/cmput301w19t10/BookSwap/wiki/User-Interface-Mockup-and-Storyboard)
 * [Release Planning](https://github.com/cmput301w19t10/BookSwap/wiki/Project-Timeline)
 * [Glossary and Information Sources](https://github.com/cmput301w19t10/BookSwap/wiki/Copyright-and-Glossory)
