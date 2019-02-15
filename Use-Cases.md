@@ -420,10 +420,11 @@
 | Precondition |This book accepted |
 | Postcondition |Book is labeled "borrowed" |
 | Basicflow |1. Owner initiates swap<br>2. Owner clicks on scan button in swap menu<br>3. Owner scans ISBN code for this book<br>4. System asks for confirmation of code, and swap<br>5. Owner clicks confirm<br>6. System waits for confirmation from borrower<br>7. Book is updated to "borrowed" and given to the borrower.<br>  |
-| Alternative flow | 1. Owner can clicks cancel during scan <br>
-    2. System presents previous swap screen.|
+| Alternative flow | 1. Owner can clicks cancel during scan <br> 2. System presents previous swap screen.|
 | Exception flow | 1. System can't read barcode.<br> 2. System presents previous swap screen.<br>  |
 |Includes|  |
+
+
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
