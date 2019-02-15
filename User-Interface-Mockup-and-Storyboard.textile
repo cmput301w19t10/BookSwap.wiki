@@ -1,1 +1,5 @@
+# Check docs/ for full png, or open/download in seperate tab
+
+!https://github.com/cmput301w19t10/BookSwap/blob/master/doc/User%20interface.png(User Interface Diagram)!
+
 !https://github.com/cmput301w19t10/BookSwap/blob/master/doc/First%20story%20board.png(Storyboard)!
