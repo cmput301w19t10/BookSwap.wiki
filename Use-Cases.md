@@ -263,10 +263,7 @@
 | Goal |As a borrower, I want to request a book that is not currently accepted or borrowed.  |
 | Trigger | click on “books available”  to view books available |
 | Precondition |This book is available for borrower<br>a borrower wants to send a request for a book|
-| Postcondition |For owner, the book in Owner list has one more request from others.<br>
-For borrower, this book will appear in his requested book list and disappear in available list.<br>
-For owner, A request from this borrower would appear in a request list of the book<br>
-For owner, the notification number in the red button adds one<br>|
+| Postcondition |For owner, the book in Owner list has one more request from others.<br>For borrower, this book will appear in his requested book list and disappear in available list.<br>For owner, A request from this borrower would appear in a request list of the book<br>For owner, the notification number in the red button adds one<br>|
 | Basicflow |1.	a borrower wants request a book and that book is available<br>2.	Borrower click “available”  to view books available in library<br>3.	Click the request button to send a request<br>  |
 | Alternative flow |  |
 | Exception flow |Borrower cannot request a book whose status is borrowed or accepted<br>  |
