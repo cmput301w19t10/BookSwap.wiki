@@ -311,6 +311,62 @@
 | Exception flow | NO|
 |Includes|  |
 
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="05.01.01">**05.01.01**</a>  |
+| Name |Owner accept a request
+| Participating Actor| Owner, book, borrower
+| Goal |As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
+| Trigger |Owner click on “available” to view all his or her books
+| Precondition |A owner wants to accept a request<br> There are at least one request for this book|
+| Postcondition |For owner, one of requests is accepted.|
+| Basicflow |1.	Owner view all his or her books in library<br><br>2.Owner click on book image<br>3.Owner finds there are some requests with all the info<br>4.	choose one request <br>5.click on “accept” button ace |
+| Alternative  flow | You could also decline a request on this interface|
+| Exception Flow | |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="05.02.01">**05.02.01**</a>  |
+| Name |Owner decline a request|
+| Participating Actor| Owner, book, borrower
+| Goal |As an owner, I want to decline a request on one of my books.|
+| Trigger |Owner click on “my books“  to view all his or her books|
+| Precondition |A owner wants to decline a request<br>This book has at least a request|
+| Postcondition |For owner, the request disappear|
+| Basicflow |1.Owner click on button “available” to open  his books list <br>2.choose the book he or she wants to view<br>3.choose one request to decline |
+| Alternative  flow | You could also decline a request on this interface|
+| Exception Flow | |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="05.03.01">**05.03.01**</a>  |
+| Name |borrower gets notified for a accept|
+| Participating Actor| Owner, book, borrower
+| Goal |As a borrower, I want to be notified of an accepted request.|
+| Trigger |Owner accept a request and the borrower get notification of this action|
+| Precondition |For borrower, the request is not accepted<br>For owner, the request is not accepted|
+| Postcondition |For borrower, the notification number adds one in the red button<br>For borrower, the request is accepted<br>For owner, the request for book is accepted and other requests for this book is declined.
+| Basicflow |1.Owner click on accept for a request<br>2.borrower receive one more notification<br>3.borrower click on this notification and could see the info |
+| Alternative flow | No|
+| Exception Flow | The notification may due to swap instead of accept|
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="05.04.01">**05.04.01**</a>  |
+| Name |Borrower view  books of accepted books|
+| Participating Actor| book, borrower|
+| Goal |As a borrower, I want to view a list of books I have requested that are accepted<br> each book with its description, and owner username.|
+| Trigger |borrower view all the requested books|
+| Precondition |A borrower wants to view accepted books|
+| Postcondition |Nothing changes|
+| Basicflow |1. Borrower click on book requested<br>2. those with status “accepted”  show up|
+| Alternative flow | You could click on swap button on this interface|
+| Exception Flow | |
+|Includes|  |
+
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
