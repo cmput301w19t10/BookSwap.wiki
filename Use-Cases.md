@@ -33,6 +33,8 @@
 * [Use case 8.3.1: Related User Story: US 08.03.01](#8.03.01): View photo
 * [Use case 9.1.1: Related User Story: US 09.01.01](#9.01.01): Specify_location
 * [Use case 9.2.1: Related User Story: US 09.02.01](#9.02.01): View_location
+* [Use case 10.01.1: Related User Story: US 10.01.01](#10.01.01): User Review
+* [Use case 10.01.2: Related User Story: US 10.01.02](#10.01.02): Write Review
 
 
 
@@ -536,3 +538,31 @@
 | Alternative flow |  |
 | Exception flow |  |
 |Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="10.01.01">**10.01.01**</a>  |
+| Name |User Review |
+| participating actor | User |
+| Goal |A user wants to view the rating of a specific user. |
+| Trigger |User selects “Review” option(button). |
+| Precondition |User is logged in and selected a user profile.|
+| Postcondition |The user review is displayed. |
+| Basicflow | 1. User selects “View review” button.<br>2. User review is displayed. |
+| Alternative flow |None|
+| Exception flow |None|
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="10.01.02">**10.01.02**</a>  |
+| Name |Write Review|
+| participating actor | User |
+| Goal |A user reviews a specific user by rating and commenting. |
+| Trigger |User selects “Leave a comment” option(button). |
+| Precondition |User is logged in and selected “review” button. |
+| Postcondition |The user reviews a user and the review is saved. |
+| Basicflow |	1. User selects “Leave a comment” button.<br>2. User rates the user by selecting the score.<br>3. User writes some comments on the user.<br>4.User select “save” button to save the review. |
+| Alternative flow |User select “Cancel” to cancel the rating.|
+| Exception flow |User did not select a rating<br> User did not leave a comment|
+|Includes| US 02.01.01 |
