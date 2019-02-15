@@ -449,7 +449,7 @@
 | Trigger |Borrower is in borrower tab|
 | Precondition |Borrower has borrowed some books  |
 | Postcondition |the list of borrowing books with information are presented |
-| Basicflow |1. Borrower selects the "borrowed books" button<br>2. System presents a view of borrowed books<br>3. The borrower can select any book for more information (see 0.01.??)<br>  |
+| Basicflow |1. Borrower selects the "borrowed books" button<br>2. System presents a view of borrowed books<br>3. The borrower can select any book for more information (see 1.04.01)<br>  |
 | Alternative flow |  |
 | Exception flow |  |
 |Includes|  |
