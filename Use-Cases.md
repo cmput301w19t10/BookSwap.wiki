@@ -1,4 +1,4 @@
-* [Use case 1.1.1: Related User Story: US 01.01.01](#1.01.01): Scanfill Book Description
+* [Use case 1.1.1: Related User Story: US 01.01.01](#1.01.01): Owner adds a book
 * [Use case 1.2.1: Related User Story: US 01.02.01](#1.02.01)
 * [Use case 1.3.1: Related User Story: US 01.03.01](#1.03.01)
 * [Use case 1.4.1: Related User Story: US 01.04.01](#1.04.01)
