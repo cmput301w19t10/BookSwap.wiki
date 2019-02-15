@@ -46,10 +46,11 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.02.01">**1.02.01**</a>  |
 | Name |Scanfill Book Description  |
-| Goal |Actors: Owner  |
-| Trigger |As a owner, I want to be able to scan a book's barcode and have it fill in the book Description  |
-| Precondition |Owner selects the scan book option (during add or edit book)  |
-| Postcondition |Barcode is vaild, Owner is adding or editing a book  |
+| paticipating | Actors: Owner |
+| Goal |  As a owner, I want to be able to scan a book's barcode and have it fill in the book|
+| Trigger |Owner selects the scan book option (during add or edit book)  |
+| Precondition |Barcode is vaild, Owner is adding or editing a book |
+| Postcondition |Book information is filled in  |
 | Basicflow |1. Owner selects scan book option<br>2. System presents screen for owner to scan barcode with camera<br>3. Owner hovers over barcode<br>4. When system detects barcode, it notifies the owner and fills in book description (minimum ISPN)<br>  |
 | Alternative flow |2.1 Owner selects back during barcode scan<br>2.2 System reverts to previous screen, with no information filled<br>  |
 | Exception flow |3.1 Barcode information hash can't be found in database<br>3.2 System notifies user that barcode read was barcode<br>  |
