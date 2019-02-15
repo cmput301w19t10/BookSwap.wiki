@@ -63,9 +63,9 @@
 | Participating Actors| Owner, Borrower  |
 | Goal |As a user, I want to be able to view the status of a book  |
 | Trigger |User selects a book  |
-| Precondition |book exists, user has a valid account  |
+| Precondition |book exists, the user has a valid account  |
 | Postcondition |？？？ |
-| Basicflow |1. User selects for more book information<br>2. System presents more book information<br>3. User can read status of a book<br>4. User presses back<br>5. System reverts to previous screen<br>  |
+| Basicflow |1. User selects for more book information<br>2. System presents more book information<br>3. User can read the status of a book<br>4. The user presses back<br>5. System reverts to previous screen<br>  |
 | Alternative flow |  |
 | Exception flow |  |
 |Includes|  |
@@ -74,11 +74,12 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.04.01">**1.04.01**</a>  |
 | Name |View books  |
-| Goal |Actors: Owner  |
-| Trigger |As an owner, I want to be able to view a summerized information of all my books  |
-| Precondition |Owner selects "view books" panel
-| Postcondition |Owner has books, Owner is logged in  |
-| Basicflow |1. Owner selects view books<br>2. System presents a list of owned books, with a image (blank), title, author, status, and whose currently borrowing it (empty)<br>  |
+|Participating Actors |Owner
+| Goal |As an owner, I want to be able to view summarized information of all my books  |
+| Trigger |Owner selects "view books" panel|
+| Precondition  |Owner has books, Owner is logged in  |
+| Postcondition |？？？ |
+| Basicflow |1. Owner selects view books<br>2. System presents a list of owned books, with an image (blank), title, author, status, and whose currently borrowing it (empty)<br>  |
 | Alternative flow |  |
 | Exception flow |3.1 Owner has no books<br>3.2 System notifies user has no books<br>  |
 |Includes|  |
