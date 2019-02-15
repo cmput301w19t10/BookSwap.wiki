@@ -452,7 +452,7 @@
 | Basicflow |1. Borrower selects the "borrowed books" button<br>2. System presents a view of borrowed books<br>3. The borrower can select any book for more information (see 1.04.01)<br>  |
 | Alternative flow |  |
 | Exception flow |  |
-|Includes| [Use Case x](#01.05.04) |
+|Includes| [Use Case 1.5.4](#01.05.04) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
