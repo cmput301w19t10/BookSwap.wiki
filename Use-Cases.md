@@ -437,8 +437,7 @@
 | Postcondition |book is now in the possession of borrower, book is now labeled as borrowed  |
 | Basicflow |2. Borrower scans the book<br>3. System presents swap, and asks for confirmation.<br>4. Borrower confirms the selections<br>5. Book is now borrowed.<br>Alternative Flow:<br>  |
 | Alternative flow |1. Borrower can clicks cancel during scan<br> 2. System presents previous screen.<br>  |
-| Exception flow |  1. System can't read barcode.<br>
-    2. System notifies user, returns to previous screen. |
+| Exception flow |  1. System can't read barcode.<br>2. System notifies user, returns to previous screen. |
 |Includes|  |
 
 | TYPE | DESCRIPTION|
