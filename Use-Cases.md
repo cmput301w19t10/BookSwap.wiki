@@ -16,7 +16,7 @@
 * [Use case 2.3.2: Related User Story: US 02.01.01](#2.03.01): Search for user
 * [Use case 6.1.1: Related User Story: US 06.01.01](#6.01.01): Owner lends book to borrower
 * [Use case 6.2.1: Related User Story: US 06.02.01](#6.02.01): 
-* [Use case 6.3.1: Related User Story: US 06.01.01](#6.03.01): Borrower views the detail for his books he is borrowing 
+* [Use case 6.3.1: Related User Story: US 06.01.01](#6.03.01): View borrowed books
 * [Use case 7.1.1: Related User Story: US 07.01.01](#7.01.01): Borrower hands over books
 * [Use case 7.2.1: Related User Story: US 07.02.01](#7.02.01): Owner receives the book
 * [Use case 8.1.1: Related User Story: US 08.01.01](#8.01.01): offering_attach_photo
