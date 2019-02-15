@@ -62,9 +62,9 @@
 | Trigger |Owner selects the scan book option (during add or edit book)  |
 | Precondition |Barcode is vaild, Owner is adding or editing a book |
 | Postcondition |Book information is filled in  |
-| Basicflow |1. Owner selects scan book option<br>2. System presents screen for owner to scan barcode with camera<br>3. Owner hovers over barcode<br>4. When system detects barcode, it notifies the owner and fills in book description (minimum ISPN)<br>  |
-| Alternative flow |2.1 Owner selects back during barcode scan<br>2.2 System reverts to previous screen, with no information filled<br>  |
-| Exception flow |3.1 Barcode information hash can't be found in database<br>3.2 System notifies user that barcode read was barcode<br>  |
+| Basicflow |1. Owner selects scan book option<br>2. System presents screen for owner to scan barcode with camera<br>3. Owner hovers over barcode<br>4. When the system detects barcode, it notifies the owner and fills in book description (minimum ISPN)<br>  |
+| Alternative flow |2.1 Owner selects back during barcode scan<br>2.2 System reverts tothe  previous screen, with no information filled<br>  |
+| Exception flow |3.1 Barcode information hash can't be found in database<br>3.2 System notifies the user that barcode read was barcode<br>  |
 |Includes|  |
 
 | TYPE | DESCRIPTION|
@@ -74,8 +74,8 @@
 | Participating Actors| Owner, Borrower  |
 | Goal |As a user, I want to be able to view the status of a book  |
 | Trigger |User selects a book  |
-| Precondition |book exists, the user has a valid account  |
-| Postcondition |？？？ |
+| Precondition |book exists, the user has a valid account |
+| Postcondition | |
 | Basicflow |1. User selects for more book information<br>2. System presents more book information<br>3. User can read the status of a book<br>4. The user presses back<br>5. System reverts to previous screen<br>  |
 | Alternative flow |  |
 | Exception flow |  |
@@ -103,8 +103,8 @@
 | Participating Actors| Owner  |
 | Goal |As an owner, I want to be able to view my books that are available  |
 | Trigger |Owner has books
-| Precondition ||
-| Postcondition ||
+| Precondition |Owner has available books|
+| Postcondition |List of available books with description are presented |
 | Basicflow |1. Owner selects the available button in his books<br>2. System presents a list of owner's available books<br>3. Owner selects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
@@ -119,7 +119,7 @@
 | Goal |As an owner, I want to be able to view my books that are available  |
 | Trigger |Owner tap "Requested" icon on the screen   |
 | Precondition |Owner has requested books |
-| Postcondition |List of requested books are presented |
+| Postcondition |List of requested books with description are presented |
 | Basicflow |1. Owner selects the Requested button in their books<br>2. System presents a list of owner's available books<br>3. Owner slects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
@@ -134,7 +134,7 @@
 | Goal |As an owner, I want to be able to view my books that are available  |
 | Trigger |Owner tap "accepted" icon on the screen   |
 | Precondition |Owner has accepted books |
-| Postcondition |List of Accepted books are presented |
+| Postcondition |List of Accepted books with description are presented |
 | Basicflow |1. Owner selects the Accepted button in his books<br>2. System presents a list of owner's available books<br>3. Owner selects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
