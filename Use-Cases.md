@@ -23,7 +23,7 @@
 * [Use case 8.2.1: Related User Story: US 08.02.01](#8.02.01) 
 * [Use case 8.3.1: Related User Story: US 08.03.01](#8.03.01)
 * [Use case 9.1.1: Related User Story: US 09.01.01](#9.01.01)
-* [Use case 9.2.1: Related User Story: US 02.01.01](#9.02.01) 
+* [Use case 9.2.1: Related User Story: US 09.02.01](#9.02.01) 
 
 
 
