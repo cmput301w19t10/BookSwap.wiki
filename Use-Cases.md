@@ -108,3 +108,15 @@
 | Exception flow |  |
 |Includes|  |
 
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="1.06.01">**1.06.01**</a>  |
+| Name |Edit Book  |
+| Goal |Actors: Owner  |
+| Trigger |As an owner, I want to be able to edit a perviously existing book  |
+| Precondition |Book Owner selects the book from owner’s book list (see 01.03.01, 1.05.xx)
+| Postcondition |Book Owner has a book to edit.  |
+| Basicflow |1. Owner selects edit option after viewing a book<br>2. System sends owner to a book editor page.<br>3. Owner fills or edits in fields<br>4. Book owner selects save changes option.<br>5. System saves and updates changes and book owner is returned to previous screen.<br>  |
+| Alternative flow |  |
+| Exception flow |1. Owner presses saved with empty essential fields<br>2. System refuses to save and notifies owner that required fields must be filled.<br>  |
+|Includes|  |
