@@ -10,7 +10,7 @@ Welcome to the BookSwap wiki!
 * Yifu C. - yifu3  
 
 Project Part 2 Deliverables 
-* [Use Case specifications]
+* [Use Case specifications](https://github.com/cmput301w19t10/BookSwap/wiki/Use-Cases)
 * [User Interface Mockup and Storyboard]
 * [Release Planning]
 * [Glossary and Information Sources]
