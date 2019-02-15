@@ -95,3 +95,17 @@
 | Alternative flow |  |
 | Exception flow |  |
 |Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="1.05.04">**1.05.04**</a>  |
+| Name |View books by status (Borrowed)  |
+| Goal |Actors: Owner  |
+| Trigger |As an owner, I want to be able to view my books that are available  |
+| Precondition |Owner has books
+| Postcondition |s  |
+| Basicflow |1. Owner selects the Borrowed button in his books<br>2. System presents a list of owner's available books<br>3. Owner slects back button<br>4. System reverts to previous screen.<br>  |
+| Alternative flow |  |
+| Exception flow |  |
+|Includes|  |
+
