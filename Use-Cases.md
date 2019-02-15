@@ -69,3 +69,15 @@
 | Exception flow |  |
 |Includes|  |
 
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="1.05.02">**1.05.02**</a>  |
+| Name |View books by status (Requested)  |
+| Goal |Actors: Owner  |
+| Trigger |As an owner, I want to be able to view my books that are available  |
+| Precondition |Owner has books
+| Postcondition |a  |
+| Basicflow |1. Owner selects the Requested button in their books<br>2. System presents a list of owner's available books<br>3. Owner slects back button<br>4. System reverts to previous screen.<br>  |
+| Alternative flow |  |
+| Exception flow |  |
+|Includes|  |
