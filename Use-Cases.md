@@ -193,7 +193,7 @@
 | Trigger |User opens the app|
 | Precondition |User is not already logged in|
 | Postcondition |new user now has a viable account|
-| Basicflow |Basic Flow: 1. User clicks "register new user"<br> 2. System prompts user to fill in information<br> 3. User enters information<br> 4. User presses "register"  |
+| Basicflow |1. User clicks "register new user"<br> 2. System prompts user to fill in information<br> 3. User enters information<br> 4. User presses "register"  |
 | Alternative flow |  |
 | Exception flow |  |
 |Includes|  |
