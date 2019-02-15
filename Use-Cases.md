@@ -279,7 +279,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="03.01.01">**03.01.01**</a>  |
+| ID |   <a name="3.01.01">**03.01.01**</a>  |
 | Name |Search Books|
 |participating actor| User, |
 | Goal |Display a list of book titles that contains the keyword|
@@ -294,7 +294,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="04.01.01">**04.01.01**</a>  |
+| ID |   <a name="4.01.01">**04.01.01**</a>  |
 | Name |borrower request a book  |
 | Participating Actors | Owner , Book , borrower |
 | Goal |As a borrower, I want to request a book that is not currently accepted or borrowed.  |
@@ -308,7 +308,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |  <a name="04.02.01">**04.02.01**</a>  |
+| ID |  <a name="4.02.01">**04.02.01**</a>  |
 | Name |Borrower view requested books  |
 | Participating Actors|Book , borrower |
 | Goal |As a borrower, I want to view a list of books I have requested, each book with its description, and owner username |
@@ -322,7 +322,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="04.03.01">**04.03.01**</a>  |
+| ID |   <a name="4.03.01">**04.03.01**</a>  |
 | Name |Owner get notified of request  |
 | Participating Actors|Borrower, Owner, book |
 | Goal |As an owner, I want to be notified of a request  |
@@ -336,7 +336,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="04.04.01">**04.04.01**</a>  |
+| ID |   <a name="4.04.01">**04.04.01**</a>  |
 | Name |Owner view requests of a book  |
 | Participating Actor| Owner, book  |
 | Goal |As an owner, I want to view all the requests on one of my books. |
@@ -350,7 +350,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="05.01.01">**05.01.01**</a>  |
+| ID |   <a name="5.01.01">**05.01.01**</a>  |
 | Name |Owner accept a request
 | Participating Actor| Owner, book, borrower
 | Goal |As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
@@ -364,7 +364,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="05.02.01">**05.02.01**</a>  |
+| ID |   <a name="5.02.01">**05.02.01**</a>  |
 | Name |Owner decline a request|
 | Participating Actor| Owner, book, borrower
 | Goal |As an owner, I want to decline a request on one of my books.|
@@ -378,7 +378,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="05.03.01">**05.03.01**</a>  |
+| ID |   <a name="5.03.01">**05.03.01**</a>  |
 | Name |borrower gets notified for a accept|
 | Participating Actor| Owner, book, borrower
 | Goal |As a borrower, I want to be notified of an accepted request.|
@@ -392,7 +392,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="05.04.01">**05.04.01**</a>  |
+| ID |   <a name="5.04.01">**05.04.01**</a>  |
 | Name |Borrower view  books of accepted books|
 | Participating Actor| book, borrower|
 | Goal |As a borrower, I want to view a list of books I have requested that are accepted<br> each book with its description, and owner username.|
