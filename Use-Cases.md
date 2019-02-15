@@ -27,3 +27,16 @@
 | Alternative flow |2.1 Owner selects back during barcode scan<br>2.2 System reverts to previous screen, with no information filled<br>  |
 | Exception flow |3.1 Barcode information hash can't be found in database<br>3.2 System notifies user that barcode read was barcode<br>  |
 |Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="1.03.01">**1.03.01**</a>  |
+| Name |Book status  |
+| Goal |Actors: Owner, Borrower  |
+| Trigger |As a user, I want to be able to view the status of a book  |
+| Precondition |User selects a book  |
+| Postcondition |book exists, user has a valid account  |
+| Basicflow |1. User selects for more book information<br>2. System presents more book information<br>3. User can read status of a book<br>4. User presses back<br>5. System reverts to previous screen<br>  |
+| Alternative flow |  |
+| Exception flow |  |
+|Includes|  |
