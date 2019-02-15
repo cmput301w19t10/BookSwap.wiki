@@ -146,3 +146,68 @@
 | Alternative flow |  |
 | Exception flow |  |
 |Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="02.01.02">**02.01.02**</a>  |
+| Name |Account login  |
+| Goal |Actors: User  |
+| Trigger |As an existing user, I want to be able to log into my account  |
+| Precondition |User opens app
+| Postcondition |user is not already logged in  |
+| Basicflow |1. User enters the username and password.<br>2. User select “Login” button.<br>3. User is logged in and the user profile is displayed<br>Alternative flow:<br>  |
+| Alternative flow |  |
+| Exception flow |3.2 System notifies user to try again<br>3.3 after repeated failures, system locks out login for a period of time.<br>Includes:<br>  |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="02.02.01">**02.02.01**</a>  |
+| Name |View My Profile  |
+| Goal |Actors: User  |
+| Trigger |As a user, I want to be able to view my profile  |
+| Precondition |User selects “Profile” option(button).
+| Postcondition |User have an account and is logged in.  |
+| Basicflow |1. User selects “Profile” button.<br>2. User profile, search bar and edit profile button are displayed.<br>  |
+| Alternative flow |  |
+| Exception flow |  |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="02.02.02">**02.02.02**</a>  |
+| Name |Edit Profile  |
+| Goal |Actors: User  |
+| Trigger |As a user, I want to be able to edit and update my profile  |
+| Precondition |User selects edit profile button.
+| Postcondition |User has a valid account  |
+| Basicflow |1. User selects the edit profile.<br>2. User edits contact information in the text box.<br>3. User edits profile picture by selecting profile picture<br>4. User select “Save” Button to save the edited profile.<br>  |
+| Alternative flow |  |
+| Exception flow |  |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="02.03.01">**02.03.01**</a>  |
+| Name |View Any Profile  |
+| Goal |Actors: User, user2  |
+| Trigger |As a user, I want to be able view a profile of a given username  |
+| Precondition |User selects a profile.
+| Postcondition |user2 is a valid user  |
+| Basicflow |1. User selects a profile<br>2. System presents user with profile information<br>  |
+| Alternative flow |  |
+| Exception flow |  |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="02.03.02">**02.03.02**</a>  |
+| Name |Search for user  |
+| Goal |Actors: User, user2  |
+| Trigger |As a user, I want to be able to search for a user of a given username  |
+| Precondition |User selects the search bar in profile screen.
+| Postcondition |user2 is a valid user  |
+| Basicflow |1. User selects search bar<br>2. System prompts user to enter in information<br>3. User enters in a user Name<br>4. System shows all profiles matching that database<br>  |
+| Alternative flow |  |
+| Exception flow |  |
+|Includes|  |
