@@ -251,3 +251,41 @@
 | Exception flow |  |
 |Includes|  |
 
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="8.01.01">**8.01.01**</a>  |
+| Name |Offering_attach_photo  |
+| Goal |Actors: Owner  |
+| Trigger |As an owner, I want to attach a photo to a book.  |
+| Precondition |User taps on a photo in a book they own
+| Postcondition |Owner has an account, owner owns specific book  |
+| Basicflow |1. Owner selects their photoframe<br>2. Owner taps “add photo” button<br>3. System presents owner with android gallery<br>4. Owner taps one photo to select<br>5. Owner taps “Save”<br>6. Owner taps “Save” again<br>7. System notifies that photo has been successfully updated<br>  |
+| Alternative flow |  |
+| Exception flow |2.2 System escapes photo saving activity, photo is unchanged<br>  |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="8.02.01">**8.02.01**</a>  |
+| Name |Offering_delete_photo  |
+| Goal |Actors Owner  |
+| Trigger |As an owner, I want to delete a photo from a book I own.  |
+| Precondition |User taps on a photo in a book they own
+| Postcondition |Owner has an account, owner owns specific book, book has a photo attached  |
+| Basicflow |1. Owner selects his photoframe<br>2. Owner selects “delete photo”<br>3. Photo is deleted from system<br>  |
+| Alternative flow |  |
+| Exception flow |2.2 System escapes photo saving activity, photo is unchanged<br>  |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="8.03.01">**8.03.01**</a>  |
+| Name |Photo_viewPhoto  |
+| Goal |Actors Owner/Borrower  |
+| Trigger |As an owner or as a borrower, I want to be able to view the full image of a book.  |
+| Precondition |User taps the photo from a book.
+| Postcondition |User has an account, book has a photo  |
+| Basicflow |1.  User taps on the photoframe<br>2.  User taps on the photo in the photo activity<br>3.  System presents full size image view<br>  |
+| Alternative flow |  |
+| Exception flow |2.2 System escapes photo activity<br>  |
+|Includes|  |
