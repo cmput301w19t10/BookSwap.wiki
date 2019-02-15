@@ -46,7 +46,7 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.02.01">**1.02.01**</a>  |
 | Name |Scanfill Book Description  |
-| paticipating | Actors: Owner |
+| paticipating Actors| Owner |
 | Goal |  As a owner, I want to be able to scan a book's barcode and have it fill in the book|
 | Trigger |Owner selects the scan book option (during add or edit book)  |
 | Precondition |Barcode is vaild, Owner is adding or editing a book |
@@ -60,10 +60,11 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.03.01">**1.03.01**</a>  |
 | Name |Book status  |
-| Goal |Actors: Owner, Borrower  |
-| Trigger |As a user, I want to be able to view the status of a book  |
-| Precondition |User selects a book  |
-| Postcondition |book exists, user has a valid account  |
+| Participating Actors| Owner, Borrower  |
+| Goal |As a user, I want to be able to view the status of a book  |
+| Trigger |User selects a book  |
+| Precondition |book exists, user has a valid account  |
+| Postcondition |？？？ |
 | Basicflow |1. User selects for more book information<br>2. System presents more book information<br>3. User can read status of a book<br>4. User presses back<br>5. System reverts to previous screen<br>  |
 | Alternative flow |  |
 | Exception flow |  |
