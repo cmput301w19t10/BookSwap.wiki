@@ -323,7 +323,7 @@
 | Basicflow |1.	Borrower want to view that  book list includes all books requested by him or herself<br>2.Borrower click on “requested books” button<br>3.All the books will appear in requested list<br>  |
 | Alternative flow | Borrower could click on swap button in this interface |
 | Exception flow | No |
-|Includes|  |
+|Includes| [Use Case 1.5.2](#1.05.02) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
@@ -407,7 +407,7 @@
 | Basicflow |1. Borrower click on book requested<br>2. those with status “accepted”  show up|
 | Alternative flow | You could click on swap button on this interface|
 | Exception Flow | |
-|Includes|  |
+|Includes| [Use Case 1.5.3](#1.05.03) |
 
 
 | TYPE | DESCRIPTION|
