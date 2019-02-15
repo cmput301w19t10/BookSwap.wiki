@@ -177,10 +177,11 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="2.01.01">**02.01.01**</a>  |
 | Name |Account creation  |
-| Goal |Actors: User  |
-| Trigger |As a new user, I want to be able to create a new account with a unique username and some information  |
-| Precondition |User opens app
-| Postcondition |User is not already logged in  |
+| Participating Actors| User|
+| Goal |As a new user, I want to be able to create a new account with a unique username and some information  |
+| Trigger |User opens the app|
+| Precondition |User is not already logged in|
+| Postcondition |new user now has a viable account|
 | Basicflow |Basic Flow: ???<br>  |
 | Alternative flow |  |
 | Exception flow |  |
@@ -189,11 +190,12 @@
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="2.01.02">**02.01.02**</a>  |
-| Name |Account login  |
-| Goal |Actors: User  |
-| Trigger |As an existing user, I want to be able to log into my account  |
-| Precondition |User opens app
-| Postcondition |user is not already logged in  |
+| Name |Account Login  |
+| Participating Actors| User|
+| Goal |As an existing user, I want to be able to log into my account  |
+| Trigger |User opens the app|
+| Precondition |user is not already logged in  |
+| Postcondition |user is now logged in|
 | Basicflow |1. User enters the username and password.<br>2. User select “Login” button.<br>3. User is logged in and the user profile is displayed<br>Alternative flow:<br>  |
 | Alternative flow |  |
 | Exception flow |3.2 System notifies user to try again<br>3.3 after repeated failures, system locks out login for a period of time.<br>Includes:<br>  |
@@ -203,10 +205,11 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="2.02.01">**02.02.01**</a>  |
 | Name |View My Profile  |
-| Goal |Actors: User  |
-| Trigger |As a user, I want to be able to view my profile  |
-| Precondition |User selects “Profile” option(button).
-| Postcondition |User have an account and is logged in.  |
+| Participating Actors| User|
+| Goal |As a user, I want to be able to view my profile  |
+| Trigger |User selects “Profile” option(button)|
+| Precondition |User have an account and is logged in.  |
+| Postcondition |The user profile updated |
 | Basicflow |1. User selects “Profile” button.<br>2. User profile, search bar and edit profile button are displayed.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
