@@ -253,6 +253,33 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
+| ID |   <a name="07.01.01">**07.01.01**</a>  |
+| Name |Borrow hand over book  |
+| Goal |Actors Borrower, book  |
+| Trigger |As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available  |
+| Precondition |Borrower can click the menu on the activity top right <br>And click the Scan to return .Borrower scan the ISBN code for return book<br>|
+| Postcondition |This book in borrowing list with status “accepted”  |
+| Basicflow |1. user click the menu in the top right in activity “borrowing list”<br>2. click “scan to return”<br>3. scan the ISBN code for the book<br>4. The book in borrowing list status will become “returning”<br>  |
+| Alternative flow |1.Borrower can click the menu on the activity top right to scan to borrow.<br>2.Borrower can click the list item in borrowing list to view the detail for the book.<br>  |
+| Exception flow |1.Can not hand over book for the status is  not “accepted”<br>  |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="07.02.01">**07.02.01**</a>  |
+| Name |Owner receive the book  |
+| Goal |Actors Owner book  |
+| Trigger |As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available  |
+| Precondition |Owner click the menu on the top right, click the choice scan to return.|
+| Postcondition |owner scan the ISBN code for get back the book  |
+| Basicflow |Basic Flow<br>1. Owner find that the book with status “returning”<br>2. Owner click the menu on the top right<br>3. Owner click the choice “scan to return”<br>4. Owner scan the book ISBN code<br>5. The status for the book become “available”<br>  |
+| Alternative flow |Owner can click the menu on the top right to choose scan to borrow.<br>  |
+| Exception flow |Owner cannot receive the book for the status is not “returning”<br>  |
+|Includes|  |
+
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
 | ID |   <a name="8.01.01">**8.01.01**</a>  |
 | Name |Offering_attach_photo  |
 | Goal |Actors: Owner  |
