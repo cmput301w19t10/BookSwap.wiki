@@ -3,17 +3,17 @@
 * [Use case 1.3.1: Related User Story: US 01.03.01](#1.03.01): Book status
 * [Use case 1.4.1: Related User Story: US 01.04.01](#1.04.01): View books
 * [Use case 1.5.1: Related User Story: US 01.05.01](#1.05.01): View books by status(Available)
-* [Use case 1.5.2: Related User Story: US 01.05.02](#1.05.02): View books by status(Requested)
-* [Use case 1.5.3: Related User Story: US 01.05.03](#1.05.03): View books by status(Accepted)
-* [Use case 1.5.4: Related User Story: US 01.05.04](#1.05.04): View books by statuc(Borrowed)
+* [Use case 1.5.2: Related User Story: US 01.05.02](#1.05.01): View books by status(Requested)
+* [Use case 1.5.3: Related User Story: US 01.05.03](#1.05.01): View books by status(Accepted)
+* [Use case 1.5.4: Related User Story: US 01.05.04](#1.05.01): View books by status(Borrowed)
 * [Use case 1.6.1: Related User Story: US 01.06.01](#1.06.01): Edit book
 * [Use case 1.7.1: Related User Story: US 01.07.01](#1.07.01): Delete book
 * [Use case 2.1.1: Related User Story: US 02.01.01](#2.01.01): Account creation
-* [Use case 2.1.2: Related User Story: US 02.01.02](#2.01.02): Account login
+* [Use case 2.1.2: Related User Story: US 02.01.02](#2.01.01): Account login
 * [Use case 2.2.1: Related User Story: US 02.02.01](#2.02.01): View my profile
-* [Use case 2.2.2: Related User Story: US 02.02.02](#2.02.02): Edit my profile
+* [Use case 2.2.2: Related User Story: US 02.02.02](#2.02.01): Edit my profile
 * [Use case 2.3.1: Related User Story: US 02.03.01](#2.03.01): View any profile
-* [Use case 2.3.2: Related User Story: US 02.01.01](#2.03.02): Search for user
+* [Use case 2.3.2: Related User Story: US 02.01.01](#2.03.01): Search for user
 * [Use case 6.1.1: Related User Story: US 06.01.01](#6.01.01): Owner lends book to borrower
 * [Use case 6.2.1: Related User Story: US 06.02.01](#6.02.01): 
 * [Use case 6.3.1: Related User Story: US 06.01.01](#6.03.01): Borrower views the detail for his books he is borrowing 
