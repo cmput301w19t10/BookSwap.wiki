@@ -78,7 +78,7 @@
 | Goal |As an owner, I want to be able to view summarized information of all my books  |
 | Trigger |Owner selects "view books" panel|
 | Precondition  |Owner has books, Owner is logged in  |
-| Postcondition |？？？ |
+| Postcondition |Summarized information of all owner's books is presented |
 | Basicflow |1. Owner selects view books<br>2. System presents a list of owned books, with an image (blank), title, author, status, and whose currently borrowing it (empty)<br>  |
 | Alternative flow |  |
 | Exception flow |3.1 Owner has no books<br>3.2 System notifies user has no books<br>  |
