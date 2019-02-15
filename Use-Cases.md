@@ -579,4 +579,4 @@
 | Basicflow |	1. User selects “Leave a comment” button.<br>2. User rates the user by selecting the score.<br>3. User writes some comments on the user.<br>4.User select “save” button to save the review. |
 | Alternative flow |User select “Cancel” to cancel the rating.|
 | Exception flow |User did not select a rating<br> User did not leave a comment|
-|Includes| US 02.01.01 |
+|Includes| [Use Case 10.1.1](#10.01.01) |
