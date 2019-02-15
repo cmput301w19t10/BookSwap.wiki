@@ -1,1 +1,1 @@
-[[https://github.com/cmput301w19t10/BookSwap/blob/master/doc/Timeline.pdf | alt=timeline]]
+[Project Timeline Feb.15, 2019](https://github.com/cmput301w19t10/BookSwap/blob/master/doc/Timeline.pdf)
