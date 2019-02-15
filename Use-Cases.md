@@ -474,8 +474,7 @@
 | Name |Owner receives the book  |
 | participating Actor|Owner, book |
 | Goal |As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available |
-| Trigger |Owner click the menu on the top right, click the choice scan to return
-owner scan the ISBN code for get back the book  |
+| Trigger |Owner click the menu on the top right, click the choice scan to return<br>owner scan the ISBN code for get back the book  |
 | Precondition |This book in borrowing list with status “returning”|
 | Postcondition |This book in borrowing list with status “available” |
 | Basicflow |1. Owner find that the book with status “returning”<br>2. Owner click the menu on the top right<br>3. Owner click the choice “scan to return”<br>4. Owner scan the book ISBN code<br>5. The status for the book become “available”<br> |
