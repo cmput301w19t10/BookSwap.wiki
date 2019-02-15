@@ -259,7 +259,7 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="04.01.01">**04.01.01**</a>  |
 | Name |borrower request a book  |
-| Participating Actors | Actors: Owner , Book , borrower |
+| Participating Actors | Owner , Book , borrower |
 | Goal |As a borrower, I want to request a book that is not currently accepted or borrowed.  |
 | Trigger | click on “books available”  to view books available |
 | Precondition |This book is available for borrower<br>a borrower wants to send a request for a book|
@@ -273,7 +273,7 @@
 | ------------- |---------------------------------------------------------|
 | ID |  <a name="04.02.01">**04.02.01**</a>  |
 | Name |Borrower view requested books  |
-| Participating |Actors Book , borrower |
+| Participating Actors|Book , borrower |
 | Goal |As a borrower, I want to view a list of books I have requested, each book with its description, and owner username |
 | Trigger |Borrower click on the requested book button to view the books requested by himself or herself |
 | Precondition |A borrower wants to view requested books|
@@ -287,14 +287,12 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="04.03.01">**04.03.01**</a>  |
 | Name |Owner get notified of request  |
-| Participating |Actors Borrower, Owner, book |
+| Participating Actors|Borrower, Owner, book |
 | Goal |As an owner, I want to be notified of a request  |
 | Trigger |borrower click on  button to request a book from books available |
 | Precondition |Owner has at least a book in the  library which is available|
-| Postcondition |For owner, the notification number in the red button adds one<br>
-For borrower, The book requested appears in the requested book list<br>
-For owner, A request appear in the request list of the book<br>|
-| Basicflow |1.	a borrow request a book of a owner<br> 2.	owner received a message of this request action<br>3.	click on this notification<br>4.	show all the info of this action<br>  |
+| Postcondition |For owner, the notification number in the red button adds one<br>For borrower, The book requested appears in the requested book list<br>For owner, A request appear in the request list of the book<br>|
+| Basicflow |1.	a borrow request a book of a owner<br> 2.owner received a message of this request action<br>3.	click on this notification<br>4.	show all the info of this action<br>  |
 | Alternative flow |No<br>  |
 | Exception flow |The notification may not be the notification of request<br>  |
 |Includes|  |
