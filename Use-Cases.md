@@ -40,3 +40,17 @@
 | Alternative flow |  |
 | Exception flow |  |
 |Includes|  |
+
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="1.04.01">**1.04.01**</a>  |
+| Name |View books  |
+| Goal |Actors: Owner  |
+| Trigger |As an owner, I want to be able to view a summerized information of all my books  |
+| Precondition |Owner selects "view books" panel
+| Postcondition |Owner has books, Owner is logged in  |
+| Basicflow |1. Owner selects view books<br>2. System presents a list of owned books, with a image (blank), title, author, status, and whose currently borrowing it (empty)<br>  |
+| Alternative flow |  |
+| Exception flow |3.1 Owner has no books<br>3.2 System notifies user has no books<br>  |
+|Includes|  |
