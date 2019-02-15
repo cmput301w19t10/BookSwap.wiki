@@ -257,6 +257,34 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
+| ID |   <a name="2.03.02">**02.03.02**</a>  |
+| Name |Search for user  |
+| Goal |Actors: User, user2  |
+| Trigger |As a user, I want to be able to search for a user of a given username  |
+| Precondition |User selects the search bar in profile screen.
+| Postcondition |user2 is a valid user  |
+| Basicflow |1. User selects search bar<br>2. System prompts user to enter in information<br>3. User enters in a user Name<br>4. System shows all profiles matching that database<br>  |
+| Alternative flow |  |
+| Exception flow |  |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="03.01.01">**03.01.01**</a>  |
+| Name |Search Books|
+|participating actor| User, |
+| Goal |Display a list of book titles that contains the keyword|
+| Trigger |User types in the keyword and hit enter.|
+| Precondition |User selected “Borrow Books”.|
+| Postcondition |A list title of book that are not currently accepted or borrowed is displayed.|
+| Basicflow |1. User enters the keyword.<br>2. User hit enter.<br>3. A list of book titles that their descriptions contain the key words are displayed |
+| Alternative flow | None |
+| Exception flow | None |
+|Includes| US 06.02.01 |
+
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
 | ID |   <a name="04.01.01">**04.01.01**</a>  |
 | Name |borrower request a book  |
 | Participating Actors | Owner , Book , borrower |
