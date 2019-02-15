@@ -272,7 +272,7 @@
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="06.03.01">**06.03.01**</a>  |
-| Name |Borrower views the detail for his books he is borrowing  |
+| Name |View Borrowed Books  |
 | Goal |Actors: Borrower, books  |
 | Trigger |As a borrower, I want to be able to view a list of books I am borrowing, each book with its description and owner username.  |
 | Precondition |Borrower is in borrower tab
