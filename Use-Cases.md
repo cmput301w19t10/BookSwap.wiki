@@ -103,8 +103,8 @@
 | Participating Actors| Owner  |
 | Goal |As an owner, I want to be able to view my books that are available  |
 | Trigger |Owner has books
-| Precondition |？？？|
-| Postcondition |？？？|
+| Precondition ||
+| Postcondition ||
 | Basicflow |1. Owner selects the available button in his books<br>2. System presents a list of owner's available books<br>3. Owner selects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
@@ -117,9 +117,9 @@
 | Name |View books by status (Requested)  |
 |Participating Actors| Owner  |
 | Goal |As an owner, I want to be able to view my books that are available  |
-| Trigger |Owner has books
-| Precondition |???|
-| Postcondition |???|
+| Trigger |Owner tap "Requested" icon on the screen   |
+| Precondition |Owner has requested books |
+| Postcondition |List of requested books are presented |
 | Basicflow |1. Owner selects the Requested button in their books<br>2. System presents a list of owner's available books<br>3. Owner slects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
@@ -134,7 +134,7 @@
 | Goal |As an owner, I want to be able to view my books that are available  |
 | Trigger |Owner tap "accepted" icon on the screen   |
 | Precondition |Owner has accepted books |
-| Postcondition |List od Accepted books are presented |
+| Postcondition |List of Accepted books are presented |
 | Basicflow |1. Owner selects the Accepted button in his books<br>2. System presents a list of owner's available books<br>3. Owner selects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
@@ -146,9 +146,9 @@
 | Name |View books by status (Borrowed)  |
 |Participating Actors| Owner|
 | Goal |As an owner, I want to be able to view my books that are available  |
-| Trigger |Owner has books|
-| Precondition |??|
-| Postcondition |??? |
+| Trigger |Owner tap "Borrowed" icon on the screen   |
+| Precondition |Owner has borrowed books |
+| Postcondition |List of borrowed books are presented |
 | Basicflow |1. Owner selects the Borrowed button in his books<br>2. System presents a list of owner's available books<br>3. Owner selects back button<br>4. System reverts to previous screen.<br>  |
 | Alternative flow |  |
 | Exception flow |  |
