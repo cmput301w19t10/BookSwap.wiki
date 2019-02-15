@@ -325,7 +325,7 @@
 | Basicflow |1.	a borrower wants request a book and that book is available<br>2.	Borrower click “available”  to view books available in library<br>3.	Click the request button to send a request<br>  |
 | Alternative flow |  |
 | Exception flow |Borrower cannot request a book whose status is borrowed or accepted<br>  |
-|Includes| Use Case 1.5.1](#1.05.01) and Use Case 3.2.1](#3.02.01) |
+|Includes| [Use Case 1.5.1](#1.05.01) and [Use Case 3.2.1](#3.02.01) |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
