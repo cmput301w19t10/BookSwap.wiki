@@ -1,29 +1,29 @@
 * [Use case 1.1.1: Related User Story: US 01.01.01](#1.01.01): Owner adds a book
-* [Use case 1.2.1: Related User Story: US 01.02.01](#1.02.01)
-* [Use case 1.3.1: Related User Story: US 01.03.01](#1.03.01)
-* [Use case 1.4.1: Related User Story: US 01.04.01](#1.04.01)
-* [Use case 1.5.1: Related User Story: US 01.05.01](#1.05.01) 
-* [Use case 1.5.2: Related User Story: US 01.05.02](#1.05.02)  
-* [Use case 1.5.3: Related User Story: US 01.05.03](#1.05.03) 
-* [Use case 1.5.4: Related User Story: US 01.05.04](#1.05.04) 
-* [Use case 1.6.1: Related User Story: US 01.06.01](#1.06.01)
-* [Use case 1.7.1: Related User Story: US 01.07.01](#1.07.01) 
-* [Use case 2.1.1: Related User Story: US 02.01.01](#2.01.01) 
-* [Use case 2.1.2: Related User Story: US 02.01.02](#2.01.02)
-* [Use case 2.2.1: Related User Story: US 02.02.01](#2.02.01)
-* [Use case 2.2.2: Related User Story: US 02.02.02](#2.02.02)   
-* [Use case 2.3.1: Related User Story: US 02.03.01](#2.03.01)
-* [Use case 2.3.2: Related User Story: US 02.01.01](#2.03.02)
-* [Use case 6.1.1: Related User Story: US 06.01.01](#6.01.01)
-* [Use case 6.2.1: Related User Story: US 06.02.01](#6.02.01)
-* [Use case 6.3.1: Related User Story: US 06.01.01](#6.03.01) 
-* [Use case 7.1.1: Related User Story: US 07.01.01](#7.01.01)
-* [Use case 7.2.1: Related User Story: US 07.02.01](#7.02.01)
-* [Use case 8.1.1: Related User Story: US 08.01.01](#8.01.01) 
-* [Use case 8.2.1: Related User Story: US 08.02.01](#8.02.01) 
-* [Use case 8.3.1: Related User Story: US 08.03.01](#8.03.01)
-* [Use case 9.1.1: Related User Story: US 09.01.01](#9.01.01)
-* [Use case 9.2.1: Related User Story: US 09.02.01](#9.02.01) 
+* [Use case 1.2.1: Related User Story: US 01.02.01](#1.02.01): Scanfill Book Description
+* [Use case 1.3.1: Related User Story: US 01.03.01](#1.03.01): Book status
+* [Use case 1.4.1: Related User Story: US 01.04.01](#1.04.01): View books
+* [Use case 1.5.1: Related User Story: US 01.05.01](#1.05.01): View books by status(Available)
+* [Use case 1.5.2: Related User Story: US 01.05.02](#1.05.02): View books by status(Requested)
+* [Use case 1.5.3: Related User Story: US 01.05.03](#1.05.03): View books by status(Accepted)
+* [Use case 1.5.4: Related User Story: US 01.05.04](#1.05.04): View books by statuc(Borrowed)
+* [Use case 1.6.1: Related User Story: US 01.06.01](#1.06.01): Edit book
+* [Use case 1.7.1: Related User Story: US 01.07.01](#1.07.01): Delete book
+* [Use case 2.1.1: Related User Story: US 02.01.01](#2.01.01): Account creation
+* [Use case 2.1.2: Related User Story: US 02.01.02](#2.01.02): Account login
+* [Use case 2.2.1: Related User Story: US 02.02.01](#2.02.01): View my profile
+* [Use case 2.2.2: Related User Story: US 02.02.02](#2.02.02): Edit my profile
+* [Use case 2.3.1: Related User Story: US 02.03.01](#2.03.01): View any profile
+* [Use case 2.3.2: Related User Story: US 02.01.01](#2.03.02): Search for user
+* [Use case 6.1.1: Related User Story: US 06.01.01](#6.01.01): Owner lends book to borrower
+* [Use case 6.2.1: Related User Story: US 06.02.01](#6.02.01): 
+* [Use case 6.3.1: Related User Story: US 06.01.01](#6.03.01): Borrower views the detail for his books he is borrowing 
+* [Use case 7.1.1: Related User Story: US 07.01.01](#7.01.01): Borrower hands over books
+* [Use case 7.2.1: Related User Story: US 07.02.01](#7.02.01): Owner receives the book
+* [Use case 8.1.1: Related User Story: US 08.01.01](#8.01.01): offering_attach_photo
+* [Use case 8.2.1: Related User Story: US 08.02.01](#8.02.01): offering_delete_photo
+* [Use case 8.3.1: Related User Story: US 08.03.01](#8.03.01): View photo
+* [Use case 9.1.1: Related User Story: US 09.01.01](#9.01.01): Specify_location
+* [Use case 9.2.1: Related User Story: US 09.02.01](#9.02.01): View_location
 
 
 
@@ -271,7 +271,7 @@
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="06.03.01">**06.03.01**</a>  |
-| Name |Borrow view the detail for his books he is borrowing  |
+| Name |Borrower views the detail for his books he is borrowing  |
 | Goal |Actors: Borrower, books  |
 | Trigger |As a borrower, I want to be able to view a list of books I am borrowing, each book with its description and owner username.  |
 | Precondition |Borrower is in borrower tab
@@ -284,7 +284,7 @@
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="07.01.01">**07.01.01**</a>  |
-| Name |Borrow hand over book  |
+| Name |Borrower hands over book  |
 | Goal |Actors Borrower, book  |
 | Trigger |As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available  |
 | Precondition |Borrower can click the menu on the activity top right <br>And click the Scan to return .Borrower scan the ISBN code for return book<br>|
@@ -297,7 +297,7 @@
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="07.02.01">**07.02.01**</a>  |
-| Name |Owner receive the book  |
+| Name |Owner receives the book  |
 | Goal |Actors Owner book  |
 | Trigger |As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available  |
 | Precondition |Owner click the menu on the top right, click the choice scan to return.|
@@ -337,7 +337,7 @@
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="8.03.01">**8.03.01**</a>  |
-| Name |Photo_viewPhoto  |
+| Name |View Photo  |
 | Goal |Actors Owner/Borrower  |
 | Trigger |As an owner or as a borrower, I want to be able to view the full image of a book.  |
 | Precondition |User taps the photo from a book.
