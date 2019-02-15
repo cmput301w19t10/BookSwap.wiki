@@ -15,6 +15,7 @@
 |Exception Flow|*Essential field exception:*<br>3.1 Owner selects "Save" button without one of the following: Book Title, Book Author.<br>3.2 System refuses to save, prompts owner to fully fill required fields  |
 |Includes| [Use Case 2](#01.01.02) and [Use Case 3](#01.01.03)|
 
+* [Use case 1.2.1: Related User Story: US 01.02.01](#1.02.01) 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.02.01">**1.02.01**</a>  |
@@ -28,6 +29,7 @@
 | Exception flow |3.1 Barcode information hash can't be found in database<br>3.2 System notifies user that barcode read was barcode<br>  |
 |Includes|  |
 
+* [Use case 1.3.1: Related User Story: US 01.03.01](#1.03.01) 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.03.01">**1.03.01**</a>  |
@@ -41,7 +43,7 @@
 | Exception flow |  |
 |Includes|  |
 
-
+* [Use case 1.4.1: Related User Story: US 01.04.01](#1.04.01) 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.04.01">**1.04.01**</a>  |
@@ -55,7 +57,7 @@
 | Exception flow |3.1 Owner has no books<br>3.2 System notifies user has no books<br>  |
 |Includes|  |
 
-
+* [Use case 1.5.1: Related User Story: US 01.05.01](#1.05.01) 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.05.01">**1.05.01**</a>  |
@@ -69,6 +71,7 @@
 | Exception flow |  |
 |Includes|  |
 
+* [Use case 1.5.2: Related User Story: US 01.05.02](#1.05.02) 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.05.02">**1.05.02**</a>  |
@@ -82,6 +85,7 @@
 | Exception flow |  |
 |Includes|  |
 
+* [Use case 1.5.3: Related User Story: US 01.05.03](#1.05.03) 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.05.03">**1.05.03**</a>  |
@@ -95,6 +99,7 @@
 | Exception flow |  |
 |Includes|  |
 
+* [Use case 1.5.4: Related User Story: US 01.05.04](#1.05.04) 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.05.04">**1.05.04**</a>  |
@@ -108,6 +113,7 @@
 | Exception flow |  |
 |Includes|  |
 
+* [Use case 1.6.1: Related User Story: US 01.06.01](#1.06.01) 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.06.01">**1.06.01**</a>  |
@@ -121,6 +127,7 @@
 | Exception flow |1. Owner presses saved with empty essential fields<br>2. System refuses to save and notifies owner that required fields must be filled.<br>  |
 |Includes|  |
 
+* [Use case 1.7.1: Related User Story: US 01.07.01](#1.07.01) 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.07.01">**1.07.01**</a>  |
