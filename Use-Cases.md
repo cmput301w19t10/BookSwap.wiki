@@ -417,7 +417,7 @@
 | Participating Actors| Owner, Book, Borrower|
 | Goal |As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.  |
 | Trigger |Owner initiates trade|
-| Precondition |This book accepted
+| Precondition |This book accepted |
 | Postcondition |Book is labeled "borrowed" |
 | Basicflow |1. Owner initiates swap<br>2. Owner clicks on scan button in swap menu<br>3. Owner scans ISBN code for this book<br>4. System asks for confirmation of code, and swap<br>5. Owner clicks confirm<br>6. System waits for confirmation from borrower<br>7. Book is updated to "borrowed" and given to the borrower.<br>  |
 | Alternative flow | 1. Owner can clicks cancel during scan <br>
@@ -429,25 +429,27 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="6.02.01">**06.02.01**</a>  |
 | Name |borrower accept book  |
-| particapating actor |Book, borrower  |
+| Participating actor |Book, borrower  |
 | Goal |As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.  |
 | Trigger |Borrower click the menu in the top right, select scan to borrow.  |
 | Precondition |Owner has initiated swap, owner has confirmed swap
 | Postcondition |book is now in the possession of borrower, book is now labeled as borrowed  |
 | Basicflow |2. Borrower scans the book<br>3. System presents swap, and asks for confirmation.<br>4. Borrower confirms the selections<br>5. Book is now borrowed.<br>Alternative Flow:<br>  |
-| Alternative flow |2. System presents previous screen.<br>  |
-| Exception flow |  |
+| Alternative flow |1. Borrower can clicks cancel during scan<br> 2. System presents previous screen.<br>  |
+| Exception flow |  1. System can't read barcode.<br>
+    2. System notifies user, returns to previous screen. |
 |Includes|  |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="6.03.01">**06.03.01**</a>  |
 | Name |View Borrowed Books  |
-| Goal |Actors: Borrower, books  |
-| Trigger |As a borrower, I want to be able to view a list of books I am borrowing, each book with its description and owner username.  |
-| Precondition |Borrower is in borrower tab
-| Postcondition |Borrower has borrowed some books  |
-| Basicflow |1. Borrower selects the "borrowed books" button<br>2. System presents a view of borrowed books<br>3. Borrower can select any book for more information (see 0.01.??)<br>  |
+| Participating actor |Book, borrower  |
+| Goal |As a borrower, I want to be able to view a list of books I am borrowing, each book with its description and owner username.  |
+| Trigger |Borrower is in borrower tab|
+| Precondition |Borrower has borrowed some books  |
+| Postcondition |the list of borrowing books with information are presented |
+| Basicflow |1. Borrower selects the "borrowed books" button<br>2. System presents a view of borrowed books<br>3. The borrower can select any book for more information (see 0.01.??)<br>  |
 | Alternative flow |  |
 | Exception flow |  |
 |Includes|  |
