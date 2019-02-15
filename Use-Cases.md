@@ -13,7 +13,7 @@
 * [Use case 2.2.1: Related User Story: US 02.02.01](#2.02.01): View my profile
 * [Use case 2.2.2: Related User Story: US 02.02.02](#2.02.01): Edit my profile
 * [Use case 2.3.1: Related User Story: US 02.03.01](#2.03.01): View any profile
-* [Use case 2.3.2: Related User Story: US 02.03.02](#2.03.02): Search for user
+* [Use case 2.3.2: Related User Story: US 02.03.02](#2.03.01): Search for user
 * [Use case 3.1.1: Related User Story: US 03.01.01](#3.01.01): Search for books
 * [Use case 4.1.1: Related User Story: US 04.01.01](#4.01.01): borrower request a book 
 * [Use case 4.2.1: Related User Story: US 04.02.01](#4.02.01): Borrower view requested books
@@ -33,8 +33,8 @@
 * [Use case 8.3.1: Related User Story: US 08.03.01](#8.03.01): View photo
 * [Use case 9.1.1: Related User Story: US 09.01.01](#9.01.01): Specify_location
 * [Use case 9.2.1: Related User Story: US 09.02.01](#9.02.01): View_location
-* [Use case 10.01.1: Related User Story: US 10.01.01](#10.01.01): User Review
-* [Use case 10.01.2: Related User Story: US 10.01.02](#10.01.02): Write Review
+* [Use case 10.01.1: Related User Story: Wow](#10.01.01): User Review
+* [Use case 10.01.2: Related User Story: Wow](#10.01.02): Write Review
 
 
 
