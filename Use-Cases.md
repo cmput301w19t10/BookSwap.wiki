@@ -289,3 +289,29 @@
 | Alternative flow | 2.1 User selects “cancel”<br> 2.2 System escapes photo activity<br>|
 | Exception flow ||
 |Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="9.01.01">**9.01.01**</a>  |
+| Name |Specify_Location  |
+| Goal |Actors Owner Goal  |
+| Trigger |As an owner, I want to attach the GPS location to show where to meet up for a book swap  |
+| Precondition |Owner taps “set location”
+| Postcondition |Owner has an account, owner owns specific book, specific book has been requested by a borrower, owner accepts the swap request.  |
+| Basicflow |1.  Owner accepts the swap request<br>2.  Owner taps on the map<br>3.  System presents owner with google maps using api<br>4.  Owner uses google maps to specifiy a location<br>5.  Owner (optionally) adds taps on comment box<br>6.  Android presents keyboard<br>7. 	Owner types in any comments<br>8. 	Owner presses save<br>  |
+| Alternative flow |2.1 Owner selects “cancel”<br>2.2 System escapes gps tag. No gps tag is saved for the swap request<br>  |
+| Exception flow |  |
+|Includes|  |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="9.02.01">**9.02.01**</a>  |
+| Name |View_location  |
+| Goal |Actors Borrower  |
+| Trigger |As a borrower, I want to view the gps location specified by the owner for the swap location.  |
+| Precondition |Borrower taps on a swap request that has been accepted
+| Postcondition |Owner and borrower has an account, owner has accept swap request, owner has created a gps tag.  |
+| Basicflow |1.  Borrower taps on an accepted swap request<br>2. 	Borrower taps on location details<br>3. 	System presents borrower with a map and comments<br>4. 	Borrower taps on map<br>5.  System presents google maps with tagged location<br>6. 	Borrower taps back<br>7. 	System presents main location details screen<br>8. 	Borrower taps back<br>9. 	System shows swap details screen<br>  |
+| Alternative flow |  |
+| Exception flow |  |
+|Includes|  |
