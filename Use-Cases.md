@@ -607,8 +607,7 @@
 | Trigger |Owner confirms returning a book from a borrower. |
 | Precondition |Borrower returns a book. |
 | Postcondition |A review is saved.  |
-| Basicflow |	1. Owner confirms receiving a book.<br>2. Borrower rates the owner by selecting the score.<br>3.Borrower comments on  the owner
- <br>4.User select “save” button to save the review. |
+| Basicflow |	1. Owner confirms receiving a book.<br>2. Borrower rates the owner by selecting the score.<br>3.Borrower comments on  the owner<br>4.User select “save” button to save the review. |
 | Alternative flow |Borrower select “Cancel” to cancel the rating.|
 | Exception flow |Borrower did not select a rating<br> Borrower did not leave a comment|
 |Includes| |
