@@ -37,6 +37,7 @@
 * [Use case 9.2.1: Related User Story: US 09.02.01](#9.02.01): View_location
 * [Use case 10.01.1: Related User Story: Wow](#10.01.01): User Review
 * [Use case 10.01.2: Related User Story: Wow](#10.01.02): Write Review
+* [Use case 10.01.3: Related User Story: Wow](#10.01.03): Exit and cancel review
 
 
 
@@ -600,7 +601,7 @@
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="10.01.03">**10.01.03**</a>  |
-| Name |Cancel Rate |
+| Name |Exit and cancel review |
 | participating actor | User |
 | Goal |A user can cancel the review page  |
 | Trigger |User click the cancel button. |
