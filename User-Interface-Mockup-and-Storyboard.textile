@@ -2,4 +2,4 @@
 
 !https://github.com/cmput301w19t10/BookSwap/blob/master/doc/User%20interface.png(User Interface Diagram)!
 
-!https://github.com/cmput301w19t10/BookSwap/blob/master/doc/First%20story%20board.png(Storyboard)!
+!https://github.com/cmput301w19t10/BookSwap/blob/master/doc/Board%201.png(Storyboard)!
