@@ -587,27 +587,28 @@
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="10.01.02">**10.01.02**</a>  |
-| Name |Write Review|
-| participating actor | User |
-| Goal |A user reviews a specific user by rating and commenting. |
-| Trigger |User selects “Leave a comment” option(button). |
-| Precondition |User is logged in and selected “review” button. |
-| Postcondition |The user reviews a user and the review is saved. |
-| Basicflow |	1. User selects “Leave a comment” button.<br>2. User rates the user by selecting the score.<br>3. User writes some comments on the user.<br>4.User select “save” button to save the review. |
-| Alternative flow |User select “Cancel” to cancel the rating.|
-| Exception flow |User did not select a rating<br> User did not leave a comment|
+| Name |Owner Reviews Borrower|
+| participating actor | Owner |
+| Goal |Owner reviews and comments a borrower who borrows a book. |
+| Trigger |Owner confirms returning a book from a borrower. |
+| Precondition |Borrower returns a book. |
+| Postcondition |A review is saved. |
+| Basicflow |	1. Owner confirms receiving a book.<br>2. Owner rates the borrower by selecting the score.<br>3. Owner comments on  the borrower.<br>4.User select “save” button to save the review. |
+| Alternative flow |Owner select “Cancel” to cancel the rating.|
+| Exception flow |Owner did not select a rating<br> Owner did not leave a comment|
 |Includes| |
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="10.01.03">**10.01.03**</a>  |
-| Name |Exit and cancel review |
-| participating actor | User |
-| Goal |A user can cancel the review page  |
-| Trigger |User click the cancel button. |
-| Precondition |User is logged in and selected “review” button. |
-| Postcondition |User will not leave any review  |
-| Basicflow |	1. User selects “Leave a comment” button.<br>2. User click the cancel button <br>3.The review page will be close <br> |
-| Alternative flow ||
-| Exception flow ||
+| Name |Borrower Reviews Owner |
+| participating actor | Borrower |
+| Goal |Borrower reviews and comments a owner that lends a book.  |
+| Trigger |Owner confirms returning a book from a borrower. |
+| Precondition |Borrower returns a book. |
+| Postcondition |A review is saved.  |
+| Basicflow |	1. Owner confirms receiving a book.<br>2. Borrower rates the owner by selecting the score.<br>3.Borrower comments on  the owner
+ <br>4.User select “save” button to save the review. |
+| Alternative flow |Borrower select “Cancel” to cancel the rating.|
+| Exception flow |Borrower did not select a rating<br> Borrower did not leave a comment|
 |Includes| |
