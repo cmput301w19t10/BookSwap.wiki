@@ -596,3 +596,17 @@
 | Alternative flow |User select “Cancel” to cancel the rating.|
 | Exception flow |User did not select a rating<br> User did not leave a comment|
 |Includes| |
+
+| TYPE | DESCRIPTION|
+| ------------- |---------------------------------------------------------|
+| ID |   <a name="10.01.03">**10.01.03**</a>  |
+| Name |Cancel Rate |
+| participating actor | User |
+| Goal |A user can cancel the review page  |
+| Trigger |User click the cancel button. |
+| Precondition |User is logged in and selected “review” button. |
+| Postcondition |User will not leave any review  |
+| Basicflow |	1. User selects “Leave a comment” button.<br>2. User click the cancel button <br>3.The review page will be close <br> |
+| Alternative flow ||
+| Exception flow ||
+|Includes| |
