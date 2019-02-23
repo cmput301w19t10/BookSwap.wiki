@@ -35,9 +35,9 @@
 * [Use case 8.3.1: Related User Story: US 08.03.01](#8.03.01): View photo
 * [Use case 9.1.1: Related User Story: US 09.01.01](#9.01.01): Specify_location
 * [Use case 9.2.1: Related User Story: US 09.02.01](#9.02.01): View_location
-* [Use case 10.01.1: Related User Story: Wow](#10.01.01): User Review
-* [Use case 10.01.2: Related User Story: Wow](#10.01.02): Owner Reviews Borrower
-* [Use case 10.01.3: Related User Story: Wow](#10.01.03): Borrower Reviews Owner
+* [Use case 10.1.1: Related User Story: Wow](#10.01.01): User Review
+* [Use case 10.2.1: Related User Story: Wow](#10.01.02): Owner Reviews Borrower
+* [Use case 10.3.1: Related User Story: Wow](#10.01.03): Borrower Reviews Owner
 
 
 
@@ -600,7 +600,7 @@
 
 | TYPE | DESCRIPTION|
 | ------------- |---------------------------------------------------------|
-| ID |   <a name="10.01.03">**10.01.03**</a>  |
+| ID |   <a name="10.01.03">**10.3.1**</a>  |
 | Name |Borrower Reviews Owner |
 | participating actor | Borrower |
 | Goal |Borrower reviews and comments a owner that lends a book.  |
