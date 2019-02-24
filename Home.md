@@ -15,3 +15,9 @@ Project Part 2 Deliverables
 * [Release Planning](https://github.com/cmput301w19t10/BookSwap/wiki/Project-Timeline)
 * [Glossary and Information Sources](https://github.com/cmput301w19t10/BookSwap/wiki/Copyright-and-Glossory)
 * [User story for WOW](https://github.com/cmput301w19t10/BookSwap/wiki/User-story-for-WOW)
+
+Project Part 3 Deliverables
+* Addressing Feedback TODO
+* [UML Class Diagram](https://github.com/cmput301w19t10/BookSwap/wiki/UML-Class-Diagram)
+* [Link to folder containing test cases]
+* [Link to folder containing test cases (Android)]
