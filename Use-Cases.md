@@ -577,7 +577,7 @@
 | participating actor | User |
 | Goal |A user wants to view the rating of a specific user. |
 | Trigger |User selects “Review” option(button). |
-| Precondition |User is logged in and selected a user profile.|
+| Precondition |Owner and borrower confirms a book is returned|
 | Postcondition |The user review is displayed. |
 | Basicflow | 1. User selects “View review” button.<br>2. User review is displayed. |
 | Alternative flow |None|
