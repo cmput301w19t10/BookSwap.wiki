@@ -319,7 +319,7 @@
 | ID |   <a name="4.01.01">**04.01.01**</a>  |
 | Name |borrower request a book  |
 | Participating Actors | Owner , Book , borrower |
-| Goal |As a borrower, I want to request a book that is not currently accepted or borrowed.  |
+| Goal |As a borrower, I want to request a book that is not currently accepted or borrowed, So user could know if he or she could borrow this book.|
 | Trigger | click on “books available”  to view books available |
 | Precondition |This book is available for borrower<br>a borrower wants to send a request for a book|
 | Postcondition |For owner, the book in Owner list has one more request from others.<br>For borrower, this book will appear in his requested book list and disappear in available list.<br>For owner, A request from this borrower would appear in a request list of the book<br>For owner, the notification number in the red button adds one<br>|
@@ -333,7 +333,7 @@
 | ID |  <a name="4.02.01">**04.02.01**</a>  |
 | Name |Borrower view requested books  |
 | Participating Actors|Book , borrower |
-| Goal |As a borrower, I want to view a list of books I have requested, each book with its description, and owner username |
+| Goal |As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, So borrower could know which books he or she has requested already. |
 | Trigger |Borrower click on the requested book button to view the books requested by himself or herself |
 | Precondition |A borrower wants to view requested books|
 | Postcondition |No change  |
@@ -347,7 +347,7 @@
 | ID |   <a name="4.03.01">**04.03.01**</a>  |
 | Name |Owner get notified of request  |
 | Participating Actors|Borrower, Owner, book |
-| Goal |As an owner, I want to be notified of a request  |
+| Goal |As an owner, I want to be notified of a request, So I could decide to accept this request in time.  |
 | Trigger |borrower click on  button to request a book from books available |
 | Precondition |Owner has at least a book in the  library which is available|
 | Postcondition |For owner, the notification number in the red button adds one<br>For borrower, The book requested appears in the requested book list<br>For owner, A request appear in the request list of the book<br>|
@@ -361,7 +361,7 @@
 | ID |   <a name="4.04.01">**04.04.01**</a>  |
 | Name |Owner view requests of a book  |
 | Participating Actor| Owner, book  |
-| Goal |As an owner, I want to view all the requests on one of my books. |
+| Goal |As an owner, I want to view all the requests on one of my books, So owner could know which request he or she could decide to accept. |
 | Trigger |on “available” to view all his or her books  |
 | Precondition |A Owner wants to view requests of his or her books|
 | Postcondition |nothing changes  |
@@ -375,7 +375,7 @@
 | ID |   <a name="5.01.01">**05.01.01**</a>  |
 | Name |Owner accept a request
 | Participating Actor| Owner, book, borrower
-| Goal |As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
+| Goal |As an owner, I want to accept a request on one of my books. (Any other requests are declined.), So owner could finally decide which borrower he or she is willing to give this book to.
 | Trigger |Owner click on “available” to view all his or her books
 | Precondition |A owner wants to accept a request<br> There are at least one request for this book|
 | Postcondition |For owner, one of requests is accepted.|
@@ -389,7 +389,7 @@
 | ID |   <a name="5.02.01">**05.02.01**</a>  |
 | Name |Owner decline a request|
 | Participating Actor| Owner, book, borrower
-| Goal |As an owner, I want to decline a request on one of my books.|
+| Goal |As an owner, I want to decline a request on one of my books, so owner could have the right not to give the book to a specific person.|
 | Trigger |Owner click on “my books“  to view all his or her books|
 | Precondition |A owner wants to decline a request<br>This book has at least a request|
 | Postcondition |For owner, the request disappear|
@@ -403,7 +403,7 @@
 | ID |   <a name="5.03.01">**05.03.01**</a>  |
 | Name |borrower gets notified for a accept|
 | Participating Actor| Owner, book, borrower
-| Goal |As a borrower, I want to be notified of an accepted request.|
+| Goal |As a borrower, I want to be notified of an accepted request, So borrower could know if he or she could get this book in time.|
 | Trigger |Owner accept a request and the borrower get notification of this action|
 | Precondition |For borrower, the request is not accepted<br>For owner, the request is not accepted|
 | Postcondition |For borrower, the notification number adds one in the red button<br>For borrower, the request is accepted<br>For owner, the request for book is accepted and other requests for this book is declined.
@@ -417,7 +417,7 @@
 | ID |   <a name="5.04.01">**05.04.01**</a>  |
 | Name |Borrower view  books of accepted books|
 | Participating Actor| book, borrower|
-| Goal |As a borrower, I want to view a list of books I have requested that are accepted<br> each book with its description, and owner username.|
+| Goal |As a borrower, I want to view a list of books I have requested that are accepted<br> each book with its description, and owner username, So borrower could know which books he or she could get.|
 | Trigger |borrower view all the requested books|
 | Precondition |A borrower wants to view accepted books|
 | Postcondition |Nothing changes|
