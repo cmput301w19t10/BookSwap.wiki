@@ -432,7 +432,7 @@
 | ID |   <a name="6.01.01">**06.01.01**</a>  |
 | Name |Owner lends book to borrower  |
 | Participating Actors| Owner, Book, Borrower|
-| Goal |As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.  |
+| Goal |As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book<br> as borrowed. So that the book can be borrowed by borrower.  |
 | Trigger |Owner initiates trade|
 | Precondition |This book accepted |
 | Postcondition |Book is labeled "borrowed" |
@@ -448,7 +448,7 @@
 | ID |   <a name="6.02.01">**06.02.01**</a>  |
 | Name |borrower accept book  |
 | Participating actor |Book, borrower  |
-| Goal |As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.  |
+| Goal |As a borrower, I want to receive an accepted book by scanning the book ISBN code <br> to confirm I have borrowed it. So that the book is belong to borrower, and appear in borrower’s borrow list. |
 | Trigger |Borrower click the menu in the top right, select scan to borrow.  |
 | Precondition |Owner has initiated swap, owner has confirmed swap
 | Postcondition |book is now in the possession of borrower, book is now labeled as borrowed  |
@@ -476,8 +476,8 @@
 | ID |   <a name="7.01.01">**07.01.01**</a>  |
 | Name |Borrower hands over book  |
 | participating Actor|Borrower, book |
-| Goal |As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available |
-| Trigger |Borrower can click the menu on the activity top right. And click the Scan to return .Borrower scan the ISBN code for return book|
+| Goal |As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.So that the owner can receive the book. |
+| Trigger |Borrower can click the menu on the activity top right. And click the Scan to return .Borrower scan the ISBN code for return book .|
 | Precondition | This book in borrowing list with status “accepted”|
 | Postcondition |For borrower, The book status will be “returning” |
 | Basicflow |1. user click the menu in the top right in activity “borrowing list”<br>2. click “scan to return”<br>3. scan the ISBN code for the book<br>4. The book in borrowing list status will become “returning”<br>  |
@@ -490,7 +490,7 @@
 | ID |   <a name="7.02.01">**07.02.01**</a>  |
 | Name |Owner receives the book  |
 | participating Actor|Owner, book |
-| Goal |As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available |
+| Goal |As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available .So that other borrower can borrow this book.|
 | Trigger |Owner click the menu on the top right, click the choice scan to return<br>owner scan the ISBN code for get back the book  |
 | Precondition |This book in borrowing list with status “returning”|
 | Postcondition |This book in borrowing list with status “available” |
