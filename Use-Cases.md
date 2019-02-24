@@ -192,7 +192,7 @@
 | ID |   <a name="2.01.01">**02.01.01**</a>  |
 | Name |Account creation  |
 | Participating Actors| User|
-| Goal |As a new user, I want to be able to create a new account with a unique username and some information  |
+| Goal |As a new user, I want to be able to create a new account with a unique username and some information, so that a user information is stored and can be retrieved later.  |
 | Trigger |User opens the app|
 | Precondition |User is not already logged in|
 | Postcondition |new user now has a viable account|
@@ -206,7 +206,7 @@
 | ID |   <a name="2.01.02">**02.01.02**</a>  |
 | Name |Account Login  |
 | Participating Actors| User|
-| Goal |As an existing user, I want to be able to log into my account  |
+| Goal |As an existing user, I want to be able to log into my account. Authorize this user to retrieve and change data for this account.  |
 | Trigger |User opens the app|
 | Precondition |user is not already logged in  |
 | Postcondition |user is now logged in|
@@ -220,7 +220,7 @@
 | ID |   <a name="2.02.01">**02.02.01**</a>  |
 | Name |View My Profile  |
 | Participating Actors| User|
-| Goal |As a user, I want to be able to view my profile  |
+| Goal |As a user, I want to be able to view my profile. So user can see the profile.  |
 | Trigger |User selects “Profile” option(button)|
 | Precondition |User have an account and is logged in.  |
 | Postcondition |The user profile updated |
@@ -234,7 +234,7 @@
 | ID |   <a name="2.02.02">**02.02.02**</a>  |
 | Name |Edit Profile  |
 | Participating Actors| User|
-| Goal |As a user, I want to be able to edit and update my profile  |
+| Goal |As a user, I want to be able to edit and update my profile. So user can change his profile information and store it.  |
 | Trigger |User selects edit profile button.|
 | Precondition |User has a valid account  |
 | Postcondition |User profile is edited and updated.|
@@ -248,7 +248,7 @@
 | ID |   <a name="2.03.01">**02.03.01**</a>  |
 | Name |View Any Profile  |
 | Participating Actors| User, User2|
-| Goal |As a user, I want to be able view a profile of a given username  |
+| Goal |As a user, I want to be able view a profile of a given username. So user can see other's profile information.  |
 | Trigger |User selects a profile.|
 | Precondition |user2 is a valid user  |
 | Postcondition |??? |
@@ -262,7 +262,7 @@
 | ID |   <a name="2.03.02">**02.03.02**</a>  |
 | Name |Search for user  |
 | Participating Actors| User, User2|
-| Goal |Actors: User, user2  |
+| Goal |User typw in keyword to search other user. So user can search other users.  |
 | Trigger |As a user, I want to be able to search for a user of a given username  |
 | Precondition |User selects the search bar in profile screen.
 | Postcondition |user2 is a valid user  |
@@ -276,7 +276,7 @@
 | ID |   <a name="3.01.01">**03.01.01**</a>  |
 | Name |Search Books|
 |participating actor| User |
-| Goal |Display a list of book titles that contains the keyword|
+| Goal |Display a list of book titles that contains the keyword. So user can select from this list of books.|
 | Trigger |User types in the keyword and hit enter.|
 | Precondition |User selected “Borrow Books”.|
 | Postcondition |A list title of book that are not currently accepted or borrowed is displayed.|
@@ -575,7 +575,7 @@
 | ID |   <a name="10.01.01">**10.01.01**</a>  |
 | Name |User Review |
 | participating actor | User |
-| Goal |A user wants to view the rating of a specific user. |
+| Goal |A user wants to view the rating of a specific user. Enables a user to review the other user so the review can be viewed by others. |
 | Trigger |User selects “Review” option(button). |
 | Precondition |Owner and borrower confirms a book is returned|
 | Postcondition |The user review is displayed. |
@@ -589,7 +589,7 @@
 | ID |   <a name="10.02.01">**10.02.01**</a>  |
 | Name |Owner Reviews Borrower|
 | participating actor | Owner |
-| Goal |Owner reviews and comments a borrower who borrows a book. |
+| Goal |Owner reviews and comments a borrower who borrows a book. So the borrower can be reviewed for others to consider. |
 | Trigger |Owner confirms returning a book from a borrower. |
 | Precondition |Borrower returns a book. |
 | Postcondition |A review is saved. |
@@ -603,7 +603,7 @@
 | ID |   <a name="10.03.01">**10.03.01**</a>  |
 | Name |Borrower Reviews Owner |
 | participating actor | Borrower |
-| Goal |Borrower reviews and comments a owner that lends a book.  |
+| Goal |Borrower reviews and comments a owner that lends a book. So the owner can be reviewed for other to consider.  |
 | Trigger |Owner confirms returning a book from a borrower. |
 | Precondition |Borrower returns a book. |
 | Postcondition |A review is saved.  |
