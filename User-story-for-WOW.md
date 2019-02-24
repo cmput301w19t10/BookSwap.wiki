@@ -1,6 +1,5 @@
 US 10.01.01<br>
-As an owner or borrower, I want to choose to review the borrower or owner that I lend to or borrowed from or not.
-
+As an owner or borrower, I want to be able to review a borrower/owner after a book is returned.
 US 10.02.01<br>
 As an owner, I wnat to review a borrower that borrowed this book.
 
