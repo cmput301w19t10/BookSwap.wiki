@@ -134,7 +134,7 @@
 | ID |   <a name="1.05.03">**1.05.03**</a>  |
 | Name |View books by status (Accepted)  |
 |Participating Actors| Owner|
-| Goal |As an owner, I want to be able to view my books that are available  |
+| Goal |As an owner, I want to be able to view my books that are accepted, so that I can know which books I accepte the borrowing request.|
 | Trigger |Owner tap "accepted" icon on the screen   |
 | Precondition |Owner has accepted books |
 | Postcondition |List of Accepted books with description are presented |
@@ -148,7 +148,7 @@
 | ID |   <a name="1.05.04">**1.05.04**</a>  |
 | Name |View books by status (Borrowed)  |
 |Participating Actors| Owner|
-| Goal |As an owner, I want to be able to view my books that are available  |
+| Goal |As an owner, I want to be able to view my books that are borrowed, so that I can know what book are borrowed away|
 | Trigger |Owner tap "Borrowed" icon on the screen   |
 | Precondition |Owner has borrowed books |
 | Postcondition |List of borrowed books are presented |
@@ -163,8 +163,8 @@
 | ID |   <a name="1.06.01">**1.06.01**</a>  |
 | Name |Edit Book  |
 |Participating Actors| Owner|
-| Goal |As an owner, I want to be able to edit a perviously existing book  |
-| Trigger |Book Owner selects the book from owner’s book list (see 01.03.01, 1.05.xx)|
+| Goal |As an owner, I want to be able to edit a previously existing book, so that I can change the existed book information |
+| Trigger |Book Owner selects the book from the owner’s book list (see 01.03.01, 1.05.xx)|
 | Precondition |Book Owner has a book to edit.  |
 | Postcondition |System saves changes to the owner’s book and returns them to book view page|
 | Basicflow |1. Owner selects edit option after viewing a book<br>2. System sends owner to a book editor page.<br>3. Owner fills or edits in fields<br>4. Book owner selects save changes option.<br>5. System saves and updates changes and book owner is returned to previous screen.<br>  |
@@ -178,7 +178,7 @@
 | ID |   <a name="1.07.01">**1.07.01**</a>  |
 | Name |Delete Book  |
 |Participating Actors| Owner|
-| Goal |As an owner, I want to be able to delete one of my books  |
+| Goal |As an owner, I want to be able to delete one of my books, so that other users would no longer see this book |
 | Trigger |Owner selects delete book from edit menu (1.06.01)
 | Precondition |Owner owns selected book, owner has a book  |
 | Postcondition |Book is deleted, all people that requested book are notified|
@@ -192,7 +192,7 @@
 | ID |   <a name="2.01.01">**02.01.01**</a>  |
 | Name |Account creation  |
 | Participating Actors| User|
-| Goal |As a new user, I want to be able to create a new account with a unique username and some information, so that a user information is stored and can be retrieved later.  |
+| Goal |As a new user, I want to be able to create a new account with a unique username and some information, so that user information is stored and can be retrieved later.  |
 | Trigger |User opens the app|
 | Precondition |User is not already logged in|
 | Postcondition |new user now has a viable account|
