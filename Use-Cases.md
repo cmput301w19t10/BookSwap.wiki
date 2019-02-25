@@ -504,7 +504,7 @@
 | ID |   <a name="8.01.01">**8.01.01**</a>  |
 | Name |Offering_attach_photo  |
 | participating Actor |Owner  |
-| Goal |As an owner, I want to attach a photo to a book.   |
+| Goal |As an owner, I want to attach a photo to a book so that another person can view a picture of the book  |
 | Trigger |User taps on a photo in a book they own  |
 | Precondition |Owner has an account, owner owns specific book |
 | Postcondition |Owner adds a photo to their book  |
@@ -518,7 +518,7 @@
 | ID |   <a name="8.02.01">**8.02.01**</a>  |
 | Name |Offering_delete_photo  |
 | participating Actor |Owner  |
-| Goal |As an owner, I want to delete a photo from a book I own. |
+| Goal |As an owner, I want to delete a photo from a book I own because I want to be able to replace it, or remove a bad photo |
 | Trigger |User taps on a photo in a book they own  |
 | Precondition |Owner has an account, owner owns specific book, book has a photo attached|
 | Postcondition |Book’s photo is deleted  |
@@ -532,7 +532,7 @@
 | ID |   <a name="8.03.01">**8.03.01**</a>  |
 | Name |Phone_View Photo  |
 | participating Actor |Owner /Borrower |
-| Goal |As an owner or as a borrower, I want to be able to view the full image of a book. |
+| Goal |As an owner or as a borrower, I want to be able to view the full image of a book in order to have a high resolution view for small details|
 | Trigger |  User taps the photo from a book.|
 | Precondition |User taps the photo from a book.|
 | Postcondition |  |
@@ -546,7 +546,7 @@
 | ID |   <a name="9.01.01">**9.01.01**</a>  |
 | Name |Specify_Location  |
 | participating Actor |Owner  |
-| Goal |As an owner, I want to attach the GPS location to show where to meet up for a book swap  |
+| Goal |As an owner, I want to attach the GPS location to show where to meet up for a book swap because I want there to be less time wasted looking for the other person |
 | Trigger | Owner taps “set location” |
 | Precondition |Owner has an account, owner owns specific book, specific book has been requested by a borrower, owner accepts the swap request.|
 | Postcondition |Owner adds a gps tag to their booking. |
@@ -560,7 +560,7 @@
 | ID |   <a name="9.02.01">**9.02.01**</a>  |
 | Name |View_location  |
 | participating Actor |Borrower |
-| Goal |As a borrower, I want to view the gps location specified by the owner for the swap location.   |
+| Goal |As a borrower, I want to view the gps location specified by the owner for the swap location in order to quickly find them without confusion.|
 | Trigger |Borrower taps on a swap request that has been accepted |
 | Precondition |Owner and borrower has an account, owner has accept swap request, owner has created a gps tag.  |
 | Postcondition |Borrower views a detailed map |
