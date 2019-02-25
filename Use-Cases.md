@@ -46,7 +46,7 @@
 | ID |   <a name="1.01.01">**1.01.01**</a>  |
 | Name |Owner adds a book  |
 | Participating Actors|Owner |
-|Goal |As a user I want to add a new book, with book information and (optionally) a photo. |
+|Goal |As a user I want to add a new book, with book information and (optionally) a photo, so that this book can be borrowed by other users.|
 |Trigger | Owner selects "Add" button. |
 | Precondition |Owner has an account, owner wants to add a book. |
 | Postcondition|A new book is created with status "Available" |
@@ -60,13 +60,13 @@
 | ------------- |---------------------------------------------------------|
 | ID |   <a name="1.02.01">**1.02.01**</a>  |
 | Name |Scanfill Book Description  |
-| paticipating Actors| Owner |
-| Goal |  As a owner, I want to be able to scan a book's barcode and have it fill in the book|
-| Trigger |Owner selects the scan book option (during add or edit book)  |
-| Precondition |Barcode is vaild, Owner is adding or editing a book |
+| participating Actors| Owner |
+| Goal |  As an owner, I want to be able to scan a book's barcode and have it fill in the book, so that others can access to the information of book.|
+| Trigger |Owner selects the scanned book option (during add or edit book)  |
+| Precondition |Barcode is valid, Owner is adding or editing a book |
 | Postcondition |Book information is filled in  |
-| Basicflow |1. Owner selects scan book option<br>2. System presents screen for owner to scan barcode with camera<br>3. Owner hovers over barcode<br>4. When the system detects barcode, it notifies the owner and fills in book description (minimum ISPN)<br>  |
-| Alternative flow |2.1 Owner selects back during barcode scan<br>2.2 System reverts tothe  previous screen, with no information filled<br>  |
+| Basicflow |1. Owner selects scan book option<br>2. System presents a screen for the owner to scan a barcode with camera<br>3. Owner hovers over barcode<br>4. When the system detects barcode, it notifies the owner and fills in book description (minimum ISBN)<br>  |
+| Alternative flow |2.1 Owner selects back during barcode scan<br>2.2 System reverts to the previous screen, with no information filled<br>  |
 | Exception flow |3.1 Barcode information hash can't be found in database<br>3.2 System notifies the user that barcode read was barcode<br>  |
 |Includes|  |
 
@@ -75,7 +75,7 @@
 | ID |   <a name="1.03.01">**1.03.01**</a>  |
 | Name |Book status  |
 | Participating Actors| Owner, Borrower  |
-| Goal |As a user, I want to be able to view the status of a book  |
+| Goal |As a user, I want to be able to view the status of a book, so that I can clearly to see my properties.|
 | Trigger |User selects a book  |
 | Precondition |book exists, the user has a valid account |
 | Postcondition | |
@@ -89,7 +89,7 @@
 | ID |   <a name="1.04.01">**1.04.01**</a>  |
 | Name |View books  |
 |Participating Actors |Owner |
-| Goal |As an owner, I want to be able to view summarized information of all my books  |
+| Goal |As an owner, I want to be able to view summarized information of all my books,so that other user and I can clearly know the information of each available book|
 | Trigger |Owner selects "view books" panel|
 | Precondition  |Owner has books, Owner is logged in  |
 | Postcondition |Summarized information of all owner's books is presented |
@@ -104,7 +104,7 @@
 | ID |   <a name="1.05.01">**1.05.01**</a>  |
 | Name |View books by status (Available)  |
 | Participating Actors| Owner  |
-| Goal |As an owner, I want to be able to view my books that are available  |
+| Goal |As an owner, I want to be able to view my books that are available, so that I know whether books are available or not|
 | Trigger |Owner has books
 | Precondition |Owner has available books|
 | Postcondition |List of available books with description are presented |
