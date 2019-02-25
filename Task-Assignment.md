@@ -32,7 +32,7 @@ Chaoran and Yifu: Partner programming on making requests, accepting a request, v
 
 Grant: Implementation of photos into books. Test cases and android test cases for photos in books. Final UML drawing, cleaning up, making it look presentable. Writing this page, debugging everyone's code, generally running around fixing random problems, correcting bad merges.
 
-Bowen: Designing database layout. Writing test cases for database (ongoing). Ongoing due to constantly changing requirements. Fixing a problem in User constructor and test cases.
+Bowen: Designing database layout. Writing test cases for database (ongoing). Ongoing due to constantly changing requirements. Fixing a problem in User constructor and test cases so that the program can compile (did not correct test case for HaoWei)
 
 Brian: No work done
 
