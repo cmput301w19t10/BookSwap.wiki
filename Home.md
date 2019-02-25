@@ -17,6 +17,7 @@ Project Part 2 Deliverables
 * [User story for WOW](https://github.com/cmput301w19t10/BookSwap/wiki/User-story-for-WOW)
 
 Project Part 3 Deliverables
+* [Task delegations](https://github.com/cmput301w19t10/BookSwap/wiki/Task-Assignment)
 * Addressing Feedback TODO
 * [UML Class Diagram](https://github.com/cmput301w19t10/BookSwap/wiki/UML-Class-Diagram)
 * [Link to folder containing test cases]
