@@ -24,5 +24,5 @@ Project Part 3 Deliverables
   * [Added task delegation page](https://github.com/cmput301w19t10/BookSwap/wiki/Task-Assignment)
   * [Fixed error in mockup](https://github.com/cmput301w19t10/BookSwap/wiki/User-Interface-Mockup-and-Storyboard)
 * [UML Class Diagram](https://github.com/cmput301w19t10/BookSwap/wiki/UML-Class-Diagram)
-* [Link to folder containing test cases]
-* [Link to folder containing test cases (Android)]
+* [Link to folder containing test cases](https://github.com/cmput301w19t10/BookSwap/tree/master/app/src/test/java/com/example/bookswap)
+* [Link to folder containing test cases (Android)](https://github.com/cmput301w19t10/BookSwap/tree/master/app/src/androidTest/java/com/example/bookswap)
