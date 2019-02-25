@@ -575,7 +575,7 @@
 | ID |   <a name="10.01.01">**10.01.01**</a>  |
 | Name |User Review |
 | participating actor | User |
-| Goal |A user wants to view the rating of a specific user. Enables a user to review the other user so the review can be viewed by others. |
+| Goal |As a user, I want to be able to view another user's reviews, so that I can access their trustworthiness. |
 | Trigger |User selects “Review” option(button). |
 | Precondition |Owner and borrower confirms a book is returned|
 | Postcondition |The user review is displayed. |
