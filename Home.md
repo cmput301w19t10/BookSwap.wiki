@@ -18,7 +18,11 @@ Project Part 2 Deliverables
 
 Project Part 3 Deliverables
 * [Task delegations](https://github.com/cmput301w19t10/BookSwap/wiki/Task-Assignment)
-* Addressing Feedback TODO
+* Addressing Feedback
+  * [Added rationale to user cases, complete use case 10](https://github.com/cmput301w19t10/BookSwap/wiki/Use-Cases)
+  * [Added user story for WOW](https://github.com/cmput301w19t10/BookSwap/wiki/User-story-for-WOW)
+  * [Added task delegation page](https://github.com/cmput301w19t10/BookSwap/wiki/Task-Assignment)
+  * [Fixed error in mockup](https://github.com/cmput301w19t10/BookSwap/wiki/User-Interface-Mockup-and-Storyboard)
 * [UML Class Diagram](https://github.com/cmput301w19t10/BookSwap/wiki/UML-Class-Diagram)
 * [Link to folder containing test cases]
 * [Link to folder containing test cases (Android)]
