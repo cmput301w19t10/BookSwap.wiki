@@ -35,3 +35,5 @@ Project Part 4 Deliverables
 * [Link to generated Javadoc documentation]()
 * [Link to the folder containing UI test cases(Android)](https://github.com/cmput301w19t10/BookSwap/tree/master/app/src/androidTest/java/com/example/bookswap)
 * [Link to the folder containing unit test cases](https://github.com/cmput301w19t10/BookSwap/tree/master/app/src/test/java/com/example/bookswap)
+* Reuse Statement
+ * No third party programs or codes that require licensing or a reuse statement have been used at this time.
