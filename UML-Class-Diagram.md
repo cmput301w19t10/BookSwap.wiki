@@ -4,4 +4,4 @@
 
 **PNG Format**
 
-![Alt text](https://github.com/cmput301w19t10/BookSwap/blob/master/doc/UML/PNG_UML.png?raw=true "PNG Format")
+![Alt text](https://github.com/cmput301w19t10/BookSwap/blob/master/doc/UML/301project_overall.pngraw=true "PNG Format")
