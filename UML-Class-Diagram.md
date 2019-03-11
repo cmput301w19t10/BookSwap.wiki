@@ -1,7 +1,6 @@
 **SVG (vector) Format**
 
-![Alt text](https://github.com/cmput301w19t10/BookSwap/blob/master/doc/UML/SVG_UML.svg?sanitize=true)
-<img src="https://github.com/cmput301w19t10/BookSwap/blob/master/doc/UML/SVG_UML.svg?sanitize=true">
+![Alt text](https://github.com/cmput301w19t10/BookSwap/blob/master/doc/UML/301project_overall.svg?sanitize=true)
 
 **PNG Format**
 
