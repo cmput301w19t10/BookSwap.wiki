@@ -32,7 +32,7 @@ Project Part 4 Deliverables
 * Addressing Feedback
   * Each member is responsible for fixing or adding their own test cases.
 * [UML Class Diagram](https://github.com/cmput301w19t10/BookSwap/wiki/UML-Class-Diagram)
-* [Link to generated Javadoc documentation]()
+* [Link to generated Javadoc documentation](https://github.com/cmput301w19t10/BookSwap/tree/master/doc/Javadoc)
 * [Link to the folder containing UI test cases(Android)](https://github.com/cmput301w19t10/BookSwap/tree/master/app/src/androidTest/java/com/example/bookswap)
 * [Link to the folder containing unit test cases](https://github.com/cmput301w19t10/BookSwap/tree/master/app/src/test/java/com/example/bookswap)
 * Reuse Statement
