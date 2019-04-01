@@ -59,5 +59,20 @@ Bowen: Finally got working database. Pair programming to implement database with
 
 Brian: No work done
 
+## Project part 5
+
+Overview: Unfinished (time constraints): Some small UI stuff, proper UI tests for all user cases (manual tests complete), 3-stage UML diagram redesign, quality of life and natural feeling application.
+
+Everyone: responsible for adjusting test cases on the work done this week to add edge cases, responsible to updating UML.
+
+HaoWei: Login, registration, user profile, main page fragments
+
+Miley: Implementation for Books excluding scan feature. Database, Picasso, image upload redesign. Reuse statement
+
+Chaoran and Yifu: Owner and borrower flow to request for a book, swap a book, and return a book, along with associated UI
+
+Grant: Implementation of all scan features, auto filling scan feature, image view changes for cropping, google map location selection. General debugging.
+
+Bowen: Database connection, main portion of promo video
 
 
