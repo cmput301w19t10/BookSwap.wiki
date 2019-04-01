@@ -63,7 +63,7 @@ Brian: No work done
 
 Overview: Unfinished (time constraints): Some small UI stuff, proper UI tests for all user cases (manual tests complete), 3-stage UML diagram redesign, quality of life and natural feeling application.
 
-Everyone: responsible for adjusting test cases on the work done this week to add edge cases, responsible to updating UML.
+Everyone: responsible to updating UML, javadoc. Although other users may be helping in creation of the reuse statement, individuals are solely responsible for the validity and completeness of their reuse statement relative to their work.
 
 HaoWei: Login, registration, user profile, main page fragments
 
