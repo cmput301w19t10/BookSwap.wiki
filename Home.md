@@ -47,7 +47,7 @@ Project Part 5 Deliverables
 * [Link to generated Javadoc documentation](https://github.com/cmput301w19t10/BookSwap/tree/master/doc/Javadoc)
 * [Link to the folder containing UI test cases(Android)](https://github.com/cmput301w19t10/BookSwap/tree/master/app/src/androidTest/java/com/example/bookswap)
 * [Link to the folder containing unit test cases](https://github.com/cmput301w19t10/BookSwap/tree/master/app/src/test/java/com/example/bookswap)
-* [Release Planning]()
+* [Release Planning](https://github.com/cmput301w19t10/BookSwap/wiki/Project-Timeline)
 * [Use Case specifications](https://github.com/cmput301w19t10/BookSwap/wiki/Use-Cases)
 * [Reuse Statement](https://github.com/cmput301w19t10/BookSwap/wiki/Reuse-Statement)
 * [Promotional Video]()
