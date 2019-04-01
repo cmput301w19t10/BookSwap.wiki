@@ -4,9 +4,9 @@ Credit for code adapted from outside sources.
 
 |  REUSE STATEMENTS                                                                          |
 | -------------------------------------------------------------------------- |
-| **1. Mitch Tabian's Google Maps & Google Places Course URLs:**<br/> --- https://codingwithmitch.com/courses/google-maps-google-places/<br/> --- https://www.youtube.com/watch?v=Vt6H9TOmsuo<br/> Accessed: March 17, 2018|
-| **2. Android ListView with different layouts for each row URLs:**<br/> --- https://stackoverflow.com/questions/4777272/android-listview-with-different-layouts-for-each-row<br/> Accessed: March 11, 2018|
-| **3. Jest URL:**<br/> --- https://github.com/searchbox-io/Jest/tree/master/jest-droid<br/> Accessed: March 11, 2018|
+| **1. Mitch Tabian's Google Maps & Google Places Course URLs:**<br/> --- https://codingwithmitch.com/courses/google-maps-google-places/<br/> --- https://www.youtube.com/watch?v=Vt6H9TOmsuo<br/> Accessed: March 17, 2019|
+| **2. Android Create a CardView URLs:**<br/> --- https://developer.android.com/guide/topics/ui/layout/cardview <br/> Accessed: March 29, 2019|
+| **3. Jest URL:**<br/> --- https://github.com/searchbox-io/Jest/tree/master/jest-droid<br/> Accessed: March 11, 2019|
 | **4. ElasticSearch License:**<br/> --- https://creativecommons.org/licenses/by-nc-nd/3.0/<br/> Accessed: March 11, 2018|
 | **5.  Help with Enums:**<br/> --- https://stackoverflow.com/questions/7996335/how-to-match-int-to-enum/7996473#7996473<br/> Accessed: March 25, 2018|
 | **6. Email Validation:**<br/> --- https://commons.apache.org/proper/commons-validator/apidocs/org/apache/commons/validator/routines/EmailValidator.html<br/> Accessed: March 27, 2018|
