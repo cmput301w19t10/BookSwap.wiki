@@ -5,7 +5,7 @@ Credit for code adapted from outside sources.
 |  REUSE STATEMENTS                                                                          |
 | -------------------------------------------------------------------------- |
 | **1. How to set background transparency:**<br/> --- https://stackoverflow.com/questions/11285961/how-to-make-a-background-20-transparent-on-android<br/> Accessed: March 26, 2019|
-| **1. How to set background with large image:**<br/> --- https://www.android-examples.com/set-background-image-in-whole-layout-android-xml/<br/> Accessed: March 26, 2019|
+| **2. How to set background with large image:**<br/> --- https://www.android-examples.com/set-background-image-in-whole-layout-android-xml/<br/> Accessed: March 26, 2019|
 | **3. Android Create a Search Interface:**<br/> --- https://developer.android.com/guide/topics/search/search-dialog#UsingSearchWidget <br/> Accessed: March 27, 2019|
 | **4. Google maps documentation and associated starter kit:**<br/> --- https://developers.google.com/maps/documentation/geocoding/start<br/> Accessed: March 29, 2019|
 | **5. Android Create a CardView URLs:**<br/> --- https://developer.android.com/guide/topics/ui/layout/cardview <br/> Accessed: March 29, 2019|
