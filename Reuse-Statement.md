@@ -8,3 +8,5 @@ Credit for code adapted from outside sources.
 | **2. Android Create a CardView URLs:**<br/> --- https://developer.android.com/guide/topics/ui/layout/cardview <br/> Accessed: March 29, 2019|
 | **3. Android scanning features quickstart repo from google:**<br/> --- https://github.com/firebase/quickstart-android/tree/master/mlkit/app/src/main/java/com/google/firebase/samples/apps/mlkit/java <br/> --- https://github.com/googlesamples/android-vision/tree/master/visionSamples/barcode-reader <br/> --- https://droidmentor.com/barcode-scanner-using-firebase-mlkit/ <br/> Accessed: March 30, 2019|
 | **4. Json from URL:**<br/> --- https://stackoverflow.com/questions/33229869/get-json-data-from-url-using-android <br/> Accessed: March 30, 2019|
+| **5. Android picasso:**<br/> --- https://github.com/square/picasso<br/> Accessed: March 30, 2019|
+| **6. Firebase Storage – Upload and Retrieve Images:**<br/> --- https://codinginflow.com/tutorials/android/firebase-storage-upload-and-retrieve-images/part-6-retrieve-images<br/> Accessed: March 30, 2019|
