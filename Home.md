@@ -50,4 +50,4 @@ Project Part 5 Deliverables
 * [Release Planning](https://github.com/cmput301w19t10/BookSwap/wiki/Project-Timeline)
 * [Use Case specifications](https://github.com/cmput301w19t10/BookSwap/wiki/Use-Cases)
 * [Reuse Statement](https://github.com/cmput301w19t10/BookSwap/wiki/Reuse-Statement)
-* [Promotional Video]()
+* [Promotional Video](https://www.youtube.com/watch?v=LOJ1L0O4fsg&feature=youtu.be)
