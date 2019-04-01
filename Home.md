@@ -37,3 +37,17 @@ Project Part 4 Deliverables
 * [Link to the folder containing unit test cases](https://github.com/cmput301w19t10/BookSwap/tree/master/app/src/test/java/com/example/bookswap)
 * Reuse Statement
   * No third party programs or codes that require licensing or a reuse statement have been used at this time.
+
+Project Part 5 Deliverables
+* [Task delegations](https://github.com/cmput301w19t10/BookSwap/wiki/Task-Assignment)
+* Addressing Feedback
+  * Each member is responsible for fixing or adding their own test cases.
+  * UML has been updated, but there was no time to drastically change it to a 3-part diagram
+* [UML Class Diagram](https://github.com/cmput301w19t10/BookSwap/wiki/UML-Class-Diagram)
+* [Link to generated Javadoc documentation](https://github.com/cmput301w19t10/BookSwap/tree/master/doc/Javadoc)
+* [Link to the folder containing UI test cases(Android)](https://github.com/cmput301w19t10/BookSwap/tree/master/app/src/androidTest/java/com/example/bookswap)
+* [Link to the folder containing unit test cases](https://github.com/cmput301w19t10/BookSwap/tree/master/app/src/test/java/com/example/bookswap)
+* [Release Planning]()
+* [Use Case specifications](https://github.com/cmput301w19t10/BookSwap/wiki/Use-Cases)
+* [Reuse Statement](https://github.com/cmput301w19t10/BookSwap/wiki/Reuse-Statement)
+* [Promotional Video]()
