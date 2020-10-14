@@ -7,7 +7,7 @@ Welcome to the BookSwap wiki!
 * Chaoran M. - cmeng2  
 * Grant L. - jcliu  
 * Bowen H. - bh1  
-* Yifu C. - yifu3  
+* Zhitao N. - zn  
 
 Project Part 2 Deliverables 
 * [Use Case specifications](https://github.com/cmput301w19t10/BookSwap/wiki/Use-Cases)
